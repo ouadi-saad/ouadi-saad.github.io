@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saad Ouadi · Engineering student, ENSEEIHT</title>
+<meta name="description" content="Portfolio and Personal and Professional Project of Saad Ouadi, engineering student at ENSEEIHT, Toulouse.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* =========================================================
+   COLOURS — change them here only
+   ========================================================= */
+:root{
+  --paper:#EDF0F3;      /* page background */
+  --panel:#F7F9FA;      /* slightly lighter surfaces */
+  --ink:#14233A;        /* main text */
+  --steel:#56657A;      /* secondary text */
+  --rule:#C9D1DA;       /* lines */
+  --copper:#A8612A;     /* accent: copper winding */
+  --copper-soft:#E9D9CB;
+  --todo:#FFF3C4;
+  --display:"Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --body:"IBM Plex Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#101B2A; --panel:#16243A; --ink:#E4EAF1; --steel:#9AA8B9;
+    --rule:#2A3B53; --copper:#D69256; --copper-soft:#3A2E27; --todo:#4A3F1A;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#101B2A; --panel:#16243A; --ink:#E4EAF1; --steel:#9AA8B9;
+  --rule:#2A3B53; --copper:#D69256; --copper-soft:#3A2E27; --todo:#4A3F1A;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.65 var(--body);-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%}
+a{color:var(--copper);text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--copper);outline-offset:3px;border-radius:2px}
+h1,h2,h3{font-family:var(--display);line-height:1.1;margin:0}
+p{margin:0 0 1em}
+
+/* Placeholder text you still have to replace */
+.todo{background:var(--todo);padding:.05em .35em;border-radius:3px;font-style:italic}
+
+/* ---------- layout ---------- */
+.shell{display:grid;grid-template-columns:15rem 1fr;max-width:78rem;margin:0 auto}
+.side{min-width:0;position:sticky;top:0;height:100vh;padding:2.5rem 1.5rem;border-right:1px solid var(--rule);display:flex;flex-direction:column;gap:2rem}
+.side .mark{font-family:var(--display);font-weight:800;font-size:1.25rem;text-decoration:none;color:var(--ink)}
+.side nav ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.15rem}
+.side nav a{display:block;padding:.35rem .6rem;border-left:2px solid transparent;color:var(--steel);text-decoration:none;font-size:.95rem}
+.side nav a:hover{color:var(--ink)}
+.side nav a.active{color:var(--ink);border-left-color:var(--copper);font-weight:500}
+.side .foot{margin-top:auto;font-size:.875rem;color:var(--steel);display:flex;flex-direction:column;gap:.3rem}
+.side .foot a{color:var(--steel)}
+main{padding:0 clamp(1.25rem,5vw,4.5rem) 4rem;min-width:0}
+section{padding:4.5rem 0 1rem;border-top:1px solid var(--rule)}
+section:first-of-type{border-top:0}
+.col{max-width:44rem}
+h2{font-size:clamp(1.9rem,3.5vw,2.6rem);font-weight:800;letter-spacing:-.01em;margin-bottom:1.25rem}
+h3{font-size:1.35rem;font-weight:600;margin:2.25rem 0 .6rem}
+.lede{font-size:1.15rem;color:var(--steel)}
+
+/* ---------- hero ---------- */
+.hero{padding:5rem 0 3rem;border-top:0}
+.hero h1{font-size:clamp(3.2rem,9vw,6.5rem);font-weight:800;letter-spacing:-.03em;line-height:.92}
+.hero .who{font-size:clamp(1.15rem,2vw,1.35rem);max-width:36rem;margin:1.5rem 0 .75rem}
+.hero .seek{display:inline-block;background:var(--copper-soft);padding:.4rem .75rem;border-radius:4px;font-weight:500;margin-bottom:1.75rem}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{display:inline-block;padding:.7rem 1.15rem;border-radius:4px;font-weight:500;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink)}
+.btn.primary{background:var(--ink);color:var(--paper)}
+.btn:hover{text-decoration:none;border-color:var(--copper)}
+.btn.primary:hover{background:var(--copper);border-color:var(--copper)}
+.wave{display:block;width:100%;height:auto;margin-top:3rem;color:var(--copper)}
+.wave .pwm{fill:var(--rule)}
+.wave .sine{fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 2.2s .3s ease-out forwards}
+.wave .axis{stroke:var(--steel);stroke-width:1;opacity:.5}
+@keyframes draw{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion: reduce){.wave .sine{animation:none;stroke-dashoffset:0}html{scroll-behavior:auto}}
+
+/* ---------- status list ---------- */
+.status{display:grid;grid-template-columns:max-content 1fr;gap:.6rem 2rem;margin:1.5rem 0 0}
+.status dt{color:var(--steel)}
+.status dd{margin:0;font-weight:500}
+
+/* ---------- timeline (a real sequence, drawn as a wire) ---------- */
+.path{list-style:none;margin:2rem 0 0;padding:0;position:relative}
+.path::before{content:"";position:absolute;left:.45rem;top:.6rem;bottom:.6rem;width:2px;background:var(--copper)}
+.path li{position:relative;padding:0 0 1.6rem 2.25rem}
+.path li::before{content:"";position:absolute;left:0;top:.35rem;width:1rem;height:1rem;border-radius:50%;background:var(--copper);box-shadow:0 0 0 4px var(--paper)}
+.path li.next::before{background:var(--paper);border:2px dashed var(--copper)}
+.path .when{display:block;color:var(--steel);font-size:.9rem}
+.path strong{font-family:var(--display);font-size:1.15rem;font-weight:600}
+
+/* ---------- projects ---------- */
+.project{margin-top:2.5rem;padding:1.75rem;background:var(--panel);border:1px solid var(--rule);border-left:4px solid var(--copper);border-radius:2px 8px 8px 2px}
+.project h3{margin:0 0 .25rem}
+.project .meta{color:var(--steel);font-size:.95rem;margin-bottom:1.25rem}
+.star{display:grid;grid-template-columns:8.5rem 1fr;gap:.9rem 1.5rem;margin:0}
+.star dt{font-weight:600;color:var(--steel);font-size:.95rem;padding-top:.1rem}
+.star dd{margin:0}
+
+/* ---------- tables ---------- */
+.scroll{overflow-x:auto;margin:1rem 0}
+table{border-collapse:collapse;width:100%;min-width:32rem;font-size:.98rem}
+th,td{text-align:left;padding:.65rem .9rem .65rem 0;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;color:var(--steel)}
+
+/* ---------- engagement & activities ---------- */
+.entries{display:grid;gap:0;margin-top:1rem}
+.entry{padding:1.25rem 0;border-bottom:1px solid var(--rule)}
+.entry h3{margin:0 0 .4rem;font-size:1.2rem}
+.entry p:last-child{margin-bottom:0}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:1rem 0}
+.tags li{border:1px solid var(--rule);padding:.3rem .8rem;border-radius:99px;background:var(--panel)}
+
+/* ---------- logbook ---------- */
+details{border-bottom:1px solid var(--rule)}
+summary{cursor:pointer;padding:1rem 0;font-weight:600;list-style:none;display:flex;gap:1rem;align-items:baseline}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"+";font-family:var(--display);color:var(--copper);width:1rem;flex:none}
+details[open] summary::before{content:"−"}
+summary time{color:var(--steel);font-weight:400;font-size:.9rem;min-width:4.5rem}
+details .body{padding:0 0 1.25rem 2rem}
+
+footer{border-top:1px solid var(--rule);margin-top:4rem;padding-top:2rem;color:var(--steel);font-size:.95rem}
+
+/* ---------- mobile ---------- */
+@media (max-width: 860px){
+  .shell{grid-template-columns:1fr}
+  .side{position:sticky;top:0;z-index:10;height:auto;flex-direction:row;align-items:center;gap:1rem;padding:.75rem 1.25rem;border-right:0;border-bottom:1px solid var(--rule);background:var(--paper)}
+  .side nav{overflow-x:auto;flex:1}
+  .side nav ol{flex-direction:row}
+  .side nav a{border-left:0;border-bottom:2px solid transparent;white-space:nowrap}
+  .side nav a.active{border-bottom-color:var(--copper)}
+  .side .foot{display:none}
+  .star{grid-template-columns:1fr;gap:.15rem}
+  .star dd{margin-bottom:.8rem}
+  .status{grid-template-columns:1fr;gap:.1rem}
+  .status dd{margin-bottom:.6rem}
+}
+</style>
+</head>
+<body>
+<div class="shell">
+
+  <aside class="side">
+    <a class="mark" href="#top">Saad Ouadi</a>
+    <nav aria-label="Sections">
+      <ol>
+        <li><a href="#top">Home</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#career">Career</a></li>
+        <li><a href="#international">International</a></li>
+        <li><a href="#engagement">Engagement</a></li>
+        <li><a href="#activities">Activities</a></li>
+        <li><a href="#logbook">Logbook</a></li>
+      </ol>
+    </nav>
+    <div class="foot">
+      <a href="mailto:saadouadi2005@gmail.com">saadouadi2005@gmail.com</a>
+      <a href="https://www.linkedin.com/in/saad-ouadi-bb5561372/">LinkedIn</a>
+      <a href="https://github.com/ouadi-saad">GitHub</a>
+    </div>
+  </aside>
+
+  <main>
+
+    <!-- =================== HOME =================== -->
+    <section class="hero" id="top">
+      <h1>Saad<br>Ouadi</h1>
+      <p class="who">Engineering student at ENSEEIHT in Toulouse, studying electronics, electrical energy and control engineering.</p>
+      <p class="seek">Looking for a 3-month internship in Toulouse from June 2027</p>
+      <div class="actions">
+        <a class="btn primary" href="assets/CV_Saad_Ouadi.pdf">Download my CV</a>
+        <a class="btn" href="mailto:saadouadi2005@gmail.com">Email me</a>
+      </div>
+
+      <!-- Decorative: a PWM signal and the sine wave it produces -->
+      <svg class="wave" viewBox="0 0 900 120" aria-hidden="true">
+        <line class="axis" x1="0" y1="60" x2="900" y2="60"/>
+        <g class="pwm" id="pwm"></g>
+        <path class="sine" d=""/>
+      </svg>
+
+      <div class="col" style="margin-top:3rem">
+        <p>This site is my Personal and Professional Project. Every experience on it is told the same way: the context, the problem, what I did, the outcome, and what I learned.</p>
+        <dl class="status">
+          <dt>Studies</dt><dd>2nd year, ENSEEIHT, 3EA department</dd>
+          <dt>Next step</dt><dd>2nd-year internship, June 2027</dd>
+          <dt>Semester 8 track</dt><dd><span class="todo">your track</span></dd>
+          <dt>Current focus</dt><dd><span class="todo">e.g. internship applications</span></dd>
+        </dl>
+      </div>
+
+      <h3>My path so far</h3>
+      <ol class="path">
+        <li><span class="when">Morocco</span><strong>Preparatory classes (CPGE)</strong><br>Two years of intensive maths and physics. <span class="todo">track: MP, PSI, PT…</span></li>
+        <li><span class="when">ENSEEIHT, Toulouse</span><strong>1st year, 3EA department</strong></li>
+        <li><span class="when">Summer 2026</span><strong>1st-year internship</strong><br><span class="todo">company, role</span></li>
+        <li><span class="when">2026 – 2027</span><strong>2nd year</strong><br>Coursework, N7 Racing, internship search.</li>
+        <li class="next"><span class="when">From June 2027</span><strong>2nd-year internship</strong><br>3 months in Toulouse.</li>
+      </ol>
+    </section>
+
+    <!-- =================== EDUCATION =================== -->
+    <section id="education">
+      <div class="col">
+        <h2>Education</h2>
+        <p class="lede">After two years of preparatory classes in Morocco, I joined ENSEEIHT, a Toulouse engineering school, in the department of electronics, electrical energy and control engineering (3EA).</p>
+        <p><span class="todo">Two or three sentences: what drew you to electrical engineering, and what surprised you once you started. Facts rather than adjectives.</span></p>
+
+        <h3>Choosing my semester 8 track</h3>
+        <p><span class="todo">Which tracks you compared, what decided it (courses, projects, where it leads in 3rd year).</span></p>
+        <p>Internship applications go out between October and January, before the semester starts. My track appears on my CV before I have followed it, so it has to be consistent with the rest of my profile.</p>
+
+        <h3>Skills and where they come from</h3>
+        <div class="scroll"><table>
+          <thead><tr><th>Area</th><th>Acquired through</th></tr></thead>
+          <tbody>
+            <tr><td>Power electronics and electrical machines</td><td>3EA courses, N7 Racing</td></tr>
+            <tr><td>Control engineering</td><td>3EA courses</td></tr>
+            <tr><td>Simulation tools</td><td><span class="todo">MATLAB/Simulink, PLECS…</span></td></tr>
+            <tr><td>Programming</td><td><span class="todo">Python, C…</span></td></tr>
+            <tr><td>Technical writing</td><td>Reports and CV written in LaTeX</td></tr>
+          </tbody>
+        </table></div>
+
+        <h3>What I still need to learn</h3>
+        <p><span class="todo">Be honest here: it is often the first thing a PPP jury reads. For example moving from simulation to real hardware, or managing a project.</span></p>
+      </div>
+    </section>
+
+    <!-- =================== PROJECTS =================== -->
+    <section id="projects">
+      <div class="col">
+        <h2>Projects</h2>
+        <p class="lede">What I built, and what each project taught me.</p>
+
+        <!-- Copy an <article> block to add a project -->
+        <article class="project">
+          <h3>N7 Racing</h3>
+          <p class="meta">ENSEEIHT Formula Student team. <span class="todo">period, role</span></p>
+          <dl class="star">
+            <dt>Context</dt><dd>N7 Racing designs an electric single-seater for the Formula Student competition. I work on the motor module.</dd>
+            <dt>Problem</dt><dd><span class="todo">What did the team need when you joined?</span></dd>
+            <dt>What I did</dt><dd><span class="todo">Two to four actions, one idea each.</span></dd>
+            <dt>Outcome</dt><dd><span class="todo">A concrete, checkable result.</span></dd>
+            <dt>What I learned</dt><dd><span class="todo">Technical lessons, and what working in a student team taught you.</span></dd>
+          </dl>
+        </article>
+
+        <article class="project">
+          <h3>Vibrational energy recovery tile</h3>
+          <p class="meta"><span class="todo">setting (TIPE? school project?), period, team size</span></p>
+          <dl class="star">
+            <dt>Context</dt><dd>Busy places such as stations and walkways see thousands of footsteps a day, all of it lost mechanical energy.</dd>
+            <dt>Problem</dt><dd>Can a floor tile convert that energy into electricity and store it to power public facilities?</dd>
+            <dt>What I did</dt><dd><span class="todo">Conversion principle, model, storage sizing, prototype or not.</span></dd>
+            <dt>Outcome</dt><dd><span class="todo">Energy recovered per step or per day, compared with the need.</span></dd>
+            <dt>What I learned</dt><dd><span class="todo">…</span></dd>
+          </dl>
+        </article>
+      </div>
+    </section>
+
+    <!-- =================== CAREER =================== -->
+    <section id="career">
+      <div class="col">
+        <h2>Career</h2>
+        <p class="lede">Where I am heading, and how I am getting there.</p>
+
+        <div class="scroll"><table>
+          <thead><tr><th>When</th><th>Goal</th></tr></thead>
+          <tbody>
+            <tr><td>2027</td><td>3-month 2nd-year internship in Toulouse. <span class="todo">field(s)</span></td></tr>
+            <tr><td>2028</td><td>3rd year and final-year internship. <span class="todo">…</span></td></tr>
+            <tr><td>Later</td><td><span class="todo">industries or roles that interest you</span></td></tr>
+          </tbody>
+        </table></div>
+
+        <h3>1st-year internship</h3>
+        <p><span class="todo">Company, dates, assignment, and what it taught you about the work you want, or don't want, to do.</span></p>
+
+        <h3>How I am searching for my internship</h3>
+        <ol class="path">
+          <li><span class="when">September – October 2026</span><strong>Prepare</strong><br>Rebuild my CV and this portfolio, list target companies.</li>
+          <li><span class="when">October 2026 – January 2027</span><strong>Apply</strong><br>Send applications early and widely, since some companies need several months of administrative clearance before hosting an intern.</li>
+          <li class="next"><span class="when">June 2027</span><strong>Start the internship</strong></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- =================== INTERNATIONAL =================== -->
+    <section id="international">
+      <div class="col">
+        <h2>International and languages</h2>
+        <p class="lede">Living and studying in a second country changes how you work with people who think differently.</p>
+
+        <div class="scroll"><table>
+          <thead><tr><th>Country</th><th>What I did there</th><th>What it gave me</th></tr></thead>
+          <tbody>
+            <tr><td>Morocco</td><td>Schooling and preparatory classes</td><td><span class="todo">…</span></td></tr>
+            <tr><td>France</td><td>Engineering degree at ENSEEIHT</td><td><span class="todo">e.g. adapting on my own to a new academic and administrative system</span></td></tr>
+          </tbody>
+        </table></div>
+
+        <h3>Languages</h3>
+        <div class="scroll"><table>
+          <thead><tr><th>Language</th><th>Level</th><th>Evidence</th></tr></thead>
+          <tbody>
+            <tr><td>Arabic</td><td><span class="todo">level</span></td><td></td></tr>
+            <tr><td>French</td><td><span class="todo">level</span></td><td>Engineering studies taught in French</td></tr>
+            <tr><td>English</td><td><span class="todo">level</span></td><td><span class="todo">courses, certification…</span></td></tr>
+          </tbody>
+        </table></div>
+      </div>
+    </section>
+
+    <!-- =================== ENGAGEMENT =================== -->
+    <section id="engagement">
+      <div class="col">
+        <h2>Engagement</h2>
+        <p class="lede">The roles I take in a group, and what I took away from events outside the curriculum.</p>
+        <div class="entries">
+          <div class="entry">
+            <h3>Class representative, 1st year</h3>
+            <p>I relayed my group's requests to teaching staff and passed information back.</p>
+            <p><span class="todo">One specific situation: an issue you raised, how, and the result.</span></p>
+          </div>
+          <div class="entry">
+            <h3>VerifAid, CSR team project</h3>
+            <p>With my team, we designed an organisation that would certify existing fundraisers to guarantee their legitimacy. <a href="assets/VerifAid.pdf">See the slides (PDF)</a></p>
+            <p><span class="todo">Your role, and what you learned.</span></p>
+          </div>
+          <div class="entry">
+            <h3>Climate Fresk workshop</h3>
+            <p>A collaborative workshop on the causes and consequences of climate change.</p>
+            <p><span class="todo">How it changes the way you see your future job as an engineer.</span></p>
+          </div>
+          <div class="entry">
+            <h3>Near Future day: women in science</h3>
+            <p>Testimonies from female scientists who faced discrimination, up to physical and psychological violence.</p>
+            <p><span class="todo">What you will do differently in a team.</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================== ACTIVITIES =================== -->
+    <section id="activities">
+      <div class="col">
+        <h2>Activities</h2>
+        <ul class="tags">
+          <li>Football</li>
+          <li>Swimming</li>
+          <li>Motorsport</li>
+        </ul>
+        <p><span class="todo">One or two sentences on what these bring you: team play, discipline, how motorsport led you to N7 Racing…</span></p>
+      </div>
+    </section>
+
+    <!-- =================== LOGBOOK =================== -->
+    <section id="logbook">
+      <div class="col">
+        <h2>Logbook</h2>
+        <p class="lede">A dated record of decisions, mistakes and fixes, kept throughout the year.</p>
+
+        <!-- Copy a <details> block to add an entry. Newest first. -->
+        <details>
+          <summary><time datetime="2026-09">Sep 2026</time>Moving my portfolio from Wix to my own website</summary>
+          <div class="body">
+            <p><strong>Context.</strong> Updating my PPP portfolio.</p>
+            <p><strong>What happened.</strong> My Wix site listed sections but showed little of how I work. I rebuilt it in HTML and hosted it on GitHub Pages.</p>
+            <p><strong>What I change.</strong> Every experience is now told as context, problem, action, outcome and lesson.</p>
+          </div>
+        </details>
+        <details>
+          <summary><time datetime="2026-09">Sep 2026</time>Choosing my semester 8 track</summary>
+          <div class="body">
+            <p><strong>What happened.</strong> <span class="todo">…</span></p>
+            <p><strong>What I change.</strong> My track shows on my CV before I even follow it, so it has to fit the rest of my profile.</p>
+          </div>
+        </details>
+        <details>
+          <summary><time datetime="2026-09">Sep 2026</time>Rebuilding my CV</summary>
+          <div class="body">
+            <p><strong>Context.</strong> Preparing internship applications.</p>
+            <p><strong>What happened.</strong> My sidebar-layout CV was read poorly by applicant tracking software, and my project work was barely visible.</p>
+            <p><strong>What I change.</strong> A single-column CV with its extracted text checked, and a profile written with facts instead of adjectives.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <footer>
+      <p>Saad Ouadi, ENSEEIHT, Toulouse. <a href="mailto:saadouadi2005@gmail.com">saadouadi2005@gmail.com</a> · <a href="https://www.linkedin.com/in/saad-ouadi-bb5561372/">LinkedIn</a> · <a href="https://github.com/ouadi-saad">GitHub</a></p>
+    </footer>
+  </main>
+</div>
+
+<script>
+// Draw the PWM bars and the sine wave
+(function(){
+  const W=900,H=120,mid=60,amp=44,periods=2,n=72;
+  const g=document.getElementById('pwm');
+  const step=W/n; let d='';
+  for(let i=0;i<n;i++){
+    const t=(i+.5)/n, v=Math.sin(2*Math.PI*periods*t);
+    const h=Math.abs(v)*amp, y=v>=0?mid-h:mid;
+    const r=document.createElementNS('http://www.w3.org/2000/svg','rect');
+    r.setAttribute('x',(i*step+1).toFixed(1)); r.setAttribute('y',y.toFixed(1));
+    r.setAttribute('width',(step*Math.abs(v)*0.8+1).toFixed(1)); r.setAttribute('height',Math.max(h,1).toFixed(1));
+    g.appendChild(r);
+  }
+  for(let x=0;x<=W;x+=4){
+    const y=mid-amp*Math.sin(2*Math.PI*periods*x/W);
+    d+=(x?'L':'M')+x+' '+y.toFixed(1);
+  }
+  document.querySelector('.wave .sine').setAttribute('d',d);
+})();
+
+// Highlight the current section in the menu
+(function(){
+  const links=[...document.querySelectorAll('.side nav a')];
+  const map=new Map(links.map(a=>[a.getAttribute('href').slice(1),a]));
+  const obs=new IntersectionObserver(es=>{
+    es.forEach(e=>{ if(e.isIntersecting){ links.forEach(l=>l.classList.remove('active')); const a=map.get(e.target.id); if(a){ a.classList.add('active'); const nav=a.closest('nav'); if(nav.scrollWidth>nav.clientWidth){ nav.scrollLeft=a.offsetLeft-16; } } }});
+  },{rootMargin:'-40% 0px -55% 0px'});
+  document.querySelectorAll('main section[id]').forEach(s=>obs.observe(s));
+})();
+</script>
+</body>
+</html>
