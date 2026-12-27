@@ -3,439 +3,453 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Saad Ouadi · Engineering student, ENSEEIHT</title>
-<meta name="description" content="Portfolio and Personal and Professional Project of Saad Ouadi, engineering student at ENSEEIHT, Toulouse.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+<title>Saad OUADI, engineering student at ENSEEIHT</title>
+<meta name="description" content="Portfolio of Saad OUADI, second-year electrical engineering student at ENSEEIHT, Toulouse: technical projects, professional project (PPP), international mobility and civic engagement.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%2314213D'/><path d='M4 16C8 4 12 4 16 16S24 28 28 16' fill='none' stroke='%23E3A06B' stroke-width='3' stroke-linecap='round'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-/* =========================================================
-   COLOURS — change them here only
-   ========================================================= */
-:root{
-  --paper:#EDF0F3;      /* page background */
-  --panel:#F7F9FA;      /* slightly lighter surfaces */
-  --ink:#14233A;        /* main text */
-  --steel:#56657A;      /* secondary text */
-  --rule:#C9D1DA;       /* lines */
-  --copper:#A8612A;     /* accent: copper winding */
-  --copper-soft:#E9D9CB;
-  --todo:#FFF3C4;
-  --display:"Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
-  --body:"IBM Plex Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+/* COLOURS: change them here only (first value = light theme, second = dark theme) */
+:root{--inverter:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 940 460'%3E%3ClinearGradient id='f' gradientUnits='userSpaceOnUse' x1='40' y1='0' x2='520' y2='0'%3E%3Cstop stop-opacity='.45'/%3E%3Cstop offset='1'/%3E%3C/linearGradient%3E%3Cg fill='none' stroke='url(%23f)' stroke-width='2.8' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M300 60V80M300 180V280M300 380V400M300 80V108L280 121M280 109V151M273 114V146M273 130H248M280 139L300 152V180M289 152L299 151L294 142M300 94H332V166H300M322 121H342M332 121L322 139H342ZM300 280V308L280 321M280 309V351M273 314V346M273 330H248M280 339L300 352V380M289 352L299 351L294 342M300 294H332V366H300M322 321H342M332 321L322 339H342ZM300 210H839M480 60V80M480 180V280M480 380V400M480 80V108L460 121M460 109V151M453 114V146M453 130H428M460 139L480 152V180M469 152L479 151L474 142M480 94H512V166H480M502 121H522M512 121L502 139H522ZM480 280V308L460 321M460 309V351M453 314V346M453 330H428M460 339L480 352V380M469 352L479 351L474 342M480 294H512V366H480M502 321H522M512 321L502 339H522ZM480 230H834M660 60V80M660 180V280M660 380V400M660 80V108L640 121M640 109V151M633 114V146M633 130H608M640 139L660 152V180M649 152L659 151L654 142M660 94H692V166H660M682 121H702M692 121L682 139H702ZM660 280V308L640 321M640 309V351M633 314V346M633 330H608M640 339L660 352V380M649 352L659 351L654 342M660 294H692V366H660M682 321H702M692 321L682 339H702ZM660 250H839M40 60H660M40 400H660M170 60V221M170 239V400M146 221H194M146 239H194M866 246V214L880 234L894 214V246'/%3E%3Ccircle cx='880' cy='230' r='46'/%3E%3Ccircle cx='34' cy='60' r='6'/%3E%3Ccircle cx='34' cy='400' r='6'/%3E%3C/g%3E%3Cg fill='url(%23f)'%3E%3Ccircle cx='300' cy='60' r='4'/%3E%3Ccircle cx='300' cy='210' r='4'/%3E%3Ccircle cx='300' cy='400' r='4'/%3E%3Ccircle cx='480' cy='60' r='4'/%3E%3Ccircle cx='480' cy='230' r='4'/%3E%3Ccircle cx='480' cy='400' r='4'/%3E%3Ccircle cx='660' cy='60' r='4'/%3E%3Ccircle cx='660' cy='250' r='4'/%3E%3Ccircle cx='660' cy='400' r='4'/%3E%3Ccircle cx='170' cy='60' r='4'/%3E%3Ccircle cx='170' cy='400' r='4'/%3E%3C/g%3E%3C/svg%3E");
+  --pwm:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 340'%3E%3ClinearGradient id='f' gradientUnits='userSpaceOnUse' x1='0' y1='0' x2='640' y2='0'%3E%3Cstop offset='.45'/%3E%3Cstop offset='1' stop-opacity='0'/%3E%3C/linearGradient%3E%3Cg fill='none' stroke='url(%23f)' stroke-linejoin='round'%3E%3Cpath stroke-width='1.6' d='M0 30L30 210L60 30L90 210L120 30L150 210L180 30L210 210L240 30L270 210L300 30L330 210L360 30L390 210L420 30L450 210L480 30L510 210L540 30L570 210L600 30L630 210L660 30L690 210L720 30L750 210L780 30L810 210L840 30L870 210L900 30'/%3E%3Cpath stroke-width='3.5' d='M0 120L15 112L30 105L45 97L60 90L75 83L90 77L105 71L120 65L135 60L150 56L165 53L180 50L195 48L210 47L225 46L240 47L255 48L270 50L285 53L300 56L315 60L330 65L345 71L360 77L375 83L390 90L405 97L420 105L435 112L450 120L465 128L480 135L495 143L510 150L525 157L540 163L555 169L570 175L585 180L600 184L615 187L630 190L645 192L660 193L675 194L690 193L705 192L720 190L735 187L750 184L765 180L780 175L795 169L810 163L825 157L840 150L855 143L870 135L885 128L900 120'/%3E%3Cpath stroke-width='2.4' d='M0 320H14V250H50V320H70V250H114V320H126V250H177V320H184V250H238V320H243V250H296V320H305V250H353V320H368V250H409V320H434V250H464V320H500V250H520V320H564V250H576V320H627V250H634V320H688V250H693V320H746V250H755V320H803V250H818V320H859V250H884V320H900'/%3E%3C/g%3E%3C/svg%3E");
+  --field:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 1600'%3E%3CradialGradient id='f' gradientUnits='userSpaceOnUse' cx='800' cy='800' r='780'%3E%3Cstop offset='.25'/%3E%3Cstop offset='1' stop-opacity='0'/%3E%3C/radialGradient%3E%3Cpath transform='rotate(62 800 800)' fill='none' stroke='url(%23f)' stroke-width='1.3' d='M800 800L800 799L801 796L802 792L804 786L808 780L814 772L821 765L830 758L841 752L853 747L866 744L879 742L893 743L906 746L918 751L929 758L938 767L945 777L949 788L950 800L949 812L945 823L938 833L929 842L918 849L906 854L893 857L879 858L866 856L853 853L841 848L830 842L821 835L814 828L808 820L804 814L802 808L801 804L800 801L800 800M800 800L800 799L799 796L798 792L796 786L792 780L786 772L779 765L770 758L759 752L747 747L734 744L721 742L707 743L694 746L682 751L671 758L662 767L655 777L651 788L650 800L651 812L655 823L662 833L671 842L682 849L694 854L707 857L721 858L734 856L747 853L759 848L770 842L779 835L786 828L792 820L796 814L798 808L799 804L800 801L800 800M800 800L800 799L801 795L803 789L806 780L812 771L820 761L831 750L844 740L859 731L876 724L895 719L914 717L933 718L952 723L970 730L985 740L998 753L1007 767L1013 783L1015 800L1013 817L1007 833L998 847L985 860L970 870L952 877L933 882L914 883L895 881L876 876L859 869L844 860L831 850L820 839L812 829L806 820L803 811L801 805L800 801L800 800M800 800L800 799L799 795L797 789L794 780L788 771L780 761L769 750L756 740L741 731L724 724L705 719L686 717L667 718L648 723L630 730L615 740L602 753L593 767L587 783L585 800L587 817L593 833L602 847L615 860L630 870L648 877L667 882L686 883L705 881L724 876L741 869L756 860L769 850L780 839L788 829L794 820L797 811L799 805L800 801L800 800M800 800L800 798L801 793L804 784L809 773L817 759L828 745L843 730L861 716L882 704L906 694L932 687L959 685L986 686L1012 692L1037 702L1058 716L1076 734L1089 754L1097 777L1100 800L1097 823L1089 846L1076 866L1058 884L1037 898L1012 908L986 914L959 915L932 913L906 906L882 896L861 884L843 870L828 855L817 841L809 827L804 816L801 807L800 802L800 800M800 800L800 798L799 793L796 784L791 773L783 759L772 745L757 730L739 716L718 704L694 694L668 687L641 685L614 686L588 692L563 702L542 716L524 734L511 754L503 777L500 800L503 823L511 846L524 866L542 884L563 898L588 908L614 914L641 915L668 913L694 906L718 896L739 884L757 870L772 855L783 841L791 827L796 816L799 807L800 802L800 800M800 800L800 797L802 790L805 778L812 763L823 745L838 725L858 705L883 685L912 669L945 655L980 646L1017 642L1054 644L1090 652L1123 666L1153 685L1177 710L1195 737L1206 768L1210 800L1206 832L1195 863L1177 890L1153 915L1123 934L1090 948L1054 956L1017 958L980 954L945 945L912 931L883 915L858 895L838 875L823 855L812 837L805 822L802 810L800 803L800 800M800 800L800 797L798 790L795 778L788 763L777 745L762 725L742 705L717 685L688 669L655 655L620 646L583 642L546 644L510 652L477 666L447 685L423 710L405 737L394 768L390 800L394 832L405 863L423 890L447 915L477 934L510 948L546 956L583 958L620 954L655 945L688 931L717 915L742 895L762 875L777 855L788 837L795 822L798 810L800 803L800 800M800 800L800 797L802 787L807 771L816 750L831 726L851 699L878 672L912 646L951 624L994 606L1042 593L1091 588L1141 591L1189 602L1234 620L1273 646L1306 679L1330 716L1345 757L1350 800L1345 843L1330 884L1306 921L1273 954L1234 980L1189 998L1141 1009L1091 1012L1042 1007L994 994L951 976L912 954L878 928L851 901L831 874L816 850L807 829L802 813L800 803L800 800M800 800L800 797L798 787L793 771L784 750L769 726L749 699L722 672L688 646L649 624L606 606L558 593L509 588L459 591L411 602L366 620L327 646L294 679L270 716L255 757L250 800L255 843L270 884L294 921L327 954L366 980L411 998L459 1009L509 1012L558 1007L606 994L649 976L688 954L722 928L749 901L769 874L784 850L793 829L798 813L800 803L800 800M800 800L800 796L803 782L809 761L822 734L841 701L868 666L904 630L948 596L1000 566L1058 542L1121 526L1187 519L1253 523L1316 537L1376 562L1428 596L1471 639L1503 689L1523 743L1530 800L1523 857L1503 911L1471 961L1428 1004L1376 1038L1316 1063L1253 1077L1187 1081L1121 1074L1058 1058L1000 1034L948 1004L904 970L868 934L841 899L822 866L809 839L803 818L800 804L800 800M800 800L800 796L797 782L791 761L778 734L759 701L732 666L696 630L652 596L600 566L542 542L479 526L413 519L347 523L284 537L224 562L172 596L129 639L97 689L77 743L70 800L77 857L97 911L129 961L172 1004L224 1038L284 1063L347 1077L413 1081L479 1074L542 1058L600 1034L652 1004L696 970L732 934L759 899L778 866L791 839L797 818L800 804L800 800M800 800L800 794L804 777L812 749L828 713L854 670L890 624L937 577L995 532L1063 492L1139 461L1222 439L1308 431L1395 435L1479 454L1557 486L1626 532L1683 588L1725 653L1751 725L1760 800L1751 875L1725 947L1683 1012L1626 1068L1557 1114L1479 1146L1395 1165L1308 1169L1222 1161L1139 1139L1063 1108L995 1068L937 1023L890 976L854 930L828 887L812 851L804 823L800 806L800 800M800 800L800 794L796 777L788 749L772 713L746 670L710 624L663 577L605 532L537 492L461 461L378 439L292 431L205 435L121 454L43 486L-26 532L-83 588L-125 653L-151 725L-160 800L-151 875L-125 947L-83 1012L-26 1068L43 1114L121 1146L205 1165L292 1169L378 1161L461 1139L537 1108L605 1068L663 1023L710 976L746 930L772 887L788 851L796 823L800 806L800 800M800 800L801 792L805 770L816 733L837 686L871 630L918 569L980 507L1056 448L1145 396L1245 355L1354 327L1467 315L1581 321L1691 346L1794 388L1884 448L1958 522L2014 608L2048 702L2060 800L2048 898L2014 992L1958 1078L1884 1152L1794 1212L1691 1254L1581 1279L1467 1285L1354 1273L1245 1245L1145 1204L1056 1152L980 1093L918 1031L871 970L837 914L816 867L805 830L801 808L800 800M800 800L799 792L795 770L784 733L763 686L729 630L682 569L620 507L544 448L455 396L355 355L246 327L133 315L19 321L-91 346L-194 388L-284 448L-358 522L-414 608L-448 702L-460 800L-448 898L-414 992L-358 1078L-284 1152L-194 1212L-91 1254L19 1279L133 1285L246 1273L355 1245L455 1204L544 1152L620 1093L682 1031L729 970L763 914L784 867L795 830L799 808L800 800M800 800L801 790L806 760L821 713L849 650L892 577L954 497L1035 416L1135 339L1252 271L1383 217L1525 180L1674 165L1823 173L1967 205L2101 261L2219 339L2317 436L2390 548L2435 671L2450 800L2435 929L2390 1052L2317 1164L2219 1261L2101 1339L1967 1395L1823 1427L1674 1435L1525 1420L1383 1383L1252 1329L1135 1261L1035 1184L954 1103L892 1023L849 950L821 887L806 840L801 810L800 800M800 800L799 790L794 760L779 713L751 650L708 577L646 497L565 416L465 339L348 271L217 217L75 180L-74 165L-223 173L-367 205L-501 261L-619 339L-717 436L-790 548L-835 671L-850 800L-835 929L-790 1052L-717 1164L-619 1261L-501 1339L-367 1395L-223 1427L-74 1435L75 1420L217 1383L348 1329L465 1261L565 1184L646 1103L708 1023L751 950L779 887L794 840L799 810L800 800'/%3E%3C/svg%3E");
+  
+  color-scheme:light dark;
+  --bg:light-dark(#F5F5F2,#0E1729);
+  --panel:light-dark(#E3E7EE,#1B2A4A);
+  --ink:light-dark(#14213D,#EDF0F5);
+  --soft:light-dark(#465067,#B4BED0);
+  --accent:light-dark(#9A5220,#E3A06B);
+  --line:light-dark(#C5CCD9,#33446A);
+  --night:#14213D; --paper:#F5F5F2; --mist:#C3CBDB; --copper:#E3A06B;
 }
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){
-    --paper:#101B2A; --panel:#16243A; --ink:#E4EAF1; --steel:#9AA8B9;
-    --rule:#2A3B53; --copper:#D69256; --copper-soft:#3A2E27; --todo:#4A3F1A;
-  }
+*,::before{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Public Sans","Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,"Segoe UI",system-ui,sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,50px);font-weight:800;letter-spacing:-.015em}
+h3{font-size:23px;font-weight:700}
+p{margin:0 0 14px;max-width:66ch}
+a{color:var(--accent);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--copper);outline-offset:3px}
+[hidden]{display:none!important}
+.band{padding:clamp(56px,7vw,104px) max(5vw,20px)}
+.in{max-width:1180px;margin:0 auto}
+.lede{font-size:20px;color:var(--soft);margin:18px 0 0}
+.night{background:var(--night);color:var(--paper)}
+.night a{color:var(--copper)} .night .lede,.night .dim{color:var(--mist)}
+.dim{color:var(--soft)}
+
+/* Menu */
+header{position:sticky;top:0;z-index:5;background:var(--night)}
+header .in{display:flex;align-items:center;gap:26px;padding:0 max(5vw,20px);max-width:none;min-height:60px}
+header b{font:700 18px Archivo,system-ui,sans-serif;color:var(--paper);white-space:nowrap}
+nav{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;color:var(--mist);text-decoration:none;font-size:15px;padding:10px 12px;border-radius:4px}
+nav a:hover,nav a.on{color:var(--paper);text-decoration:underline;text-decoration-color:var(--copper);text-decoration-thickness:2px;text-underline-offset:7px}
+
+/* Home */
+.hero h1{font-size:clamp(56px,11.5vw,156px);font-weight:800;letter-spacing:-.03em;line-height:.95}
+.hero .who{font-size:clamp(19px,2vw,23px);line-height:1.45;margin:26px 0 8px;max-width:44ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 0}
+.btn{padding:12px 20px;border-radius:4px;border:2px solid var(--copper);color:var(--copper);text-decoration:none;font-weight:600}
+.night .btn.full{background:var(--copper);color:var(--night)}
+.btn:hover{text-decoration:underline}
+.hero{padding-top:clamp(44px,7vw,104px);padding-bottom:0}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;column-gap:32px}
+.hero .in>*{grid-column:1/-1}
+.hero .btns{grid-column:1;align-self:start;margin-bottom:clamp(56px,7vw,96px)}
+.hero{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E"),radial-gradient(620px 460px at calc(50% + min(50vw,600px) - 200px) 82%,#284078 0,transparent 100%),radial-gradient(70% 90% at 0 0,#1D3060 0,transparent 100%),#111B36!important}
+.hero{isolation:isolate}
+.bg{position:absolute;left:50px;top:52px;overflow:visible;z-index:-1;pointer-events:none;fill:none;stroke:#8FA8E6;stroke-width:1.2;opacity:.2}
+/* Rest of the page: the same soft light, with field lines, an inverter (PPP) and its PWM (Studies) */
+.band:not(.hero){position:relative;isolation:isolate;overflow:clip;background-image:radial-gradient(900px 620px at var(--side,100%) 12%,var(--glow,light-dark(#FFFFFF,#1D2F5C)) 0,transparent 100%)!important}
+.band:not(.hero)::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:currentColor;opacity:.18;-webkit-mask:var(--field) no-repeat calc(var(--side,100%) + var(--shift,800px)) 0/1600px;mask:var(--field) no-repeat calc(var(--side,100%) + var(--shift,800px)) 0/1600px}
+#projects,#mobility,#other{--side:0%;--shift:-800px}
+.night.band{--glow:#24396C}
+@media(max-width:1159px){#ppp{padding-bottom:270px} #ppp::before{-webkit-mask:var(--inverter) no-repeat 50% calc(100% - 34px)/min(440px,90vw),var(--field) no-repeat calc(100% + 800px) 0/1600px;mask:var(--inverter) no-repeat 50% calc(100% - 34px)/min(440px,90vw),var(--field) no-repeat calc(100% + 800px) 0/1600px}}
+@media(min-width:1160px){#ppp::before{-webkit-mask:var(--inverter) no-repeat calc(100% - 24px) 26px/480px,var(--field) no-repeat calc(100% + 800px) 330px/1600px;mask:var(--inverter) no-repeat calc(100% - 24px) 26px/480px,var(--field) no-repeat calc(100% + 800px) 330px/1600px}}
+@media(min-width:861px){#studies::before{-webkit-mask:var(--pwm) no-repeat 0 calc(100% - 56px)/54vw;mask:var(--pwm) no-repeat 0 calc(100% - 56px)/54vw}}
+#video{background-image:none!important} #video::before{display:none!important}
+
+/* Small generator charging a battery, in the corner */
+.hero{position:relative;overflow:clip;border-bottom:2px solid #34456F}
+#gen{grid-column:2!important;position:relative;width:300px;margin:0 0 clamp(40px,5vw,64px)} #gen canvas{display:block;width:300px;height:104px}
+#gen i{position:absolute;left:0;top:0;width:104px;height:104px;border-radius:50%;touch-action:none;cursor:grab}
+.wheel{transform-box:fill-box;transform-origin:center}
+#car{position:absolute;left:0;bottom:-1px;padding:10px 6px 0;border:0;background:none;cursor:pointer;line-height:0;touch-action:manipulation}
+#gen figcaption{font-size:14px;color:var(--mist);text-align:right;margin-top:6px}
+
+/* Two columns: title on the left, content on the right */
+.split{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:28px 64px;align-items:start}
+.rows>*{padding:26px 0;border-top:1px solid var(--line)}
+.rows>*:first-child{border-top:0;padding-top:4px}
+.rows h3+p{margin-top:8px}
+.when{color:var(--accent);font-weight:600;font-size:15px;margin:0 0 4px}
+.night .when{color:var(--copper)}
+ul{margin:0;padding-left:20px} li{margin-bottom:6px;max-width:66ch}
+dl{display:grid;grid-template-columns:130px minmax(0,1fr);gap:10px 24px;margin:18px 0 0}
+dt{font-weight:700;color:var(--soft)} dd{margin:0;max-width:62ch}
+
+/* Main project */
+.main{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);background:var(--panel);margin:44px 0 20px}
+.main>div{padding:clamp(24px,3.4vw,44px)}
+.main>div+div{background:var(--night);color:var(--paper)}
+.main h3{font-size:32px} .main .chain .dim{color:var(--mist)}
+.chain{list-style:none;padding:0;margin:20px 0 0}
+.chain li{padding:12px 0;border-top:1px solid #33446A;margin:0}
+.chain b{display:block}
+
+/* Professional project */
+.jobs{display:grid;grid-template-columns:5fr 4fr 4fr;gap:20px;margin:44px 0 0}
+.jobs>div{padding:26px;background:#1E2E52}
+.jobs>div:first-child{background:var(--copper);color:var(--night)}
+.jobs>div:first-child .when,.jobs>div:first-child .dim{color:var(--night)}
+.jobs p:last-child{margin:0}
+.road{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin:26px 0 0;padding:0;list-style:none;border-top:2px solid var(--copper)}
+.road li{padding-top:22px;position:relative;margin:0}
+.road li::before{content:"";position:absolute;top:-9px;left:0;width:16px;height:16px;border-radius:50%;background:var(--copper)}
+.road li:last-child::before{background:var(--night);border:3px solid var(--copper)}
+.road p.dim{margin-top:8px}
+.sub{margin:64px 0 0;font-size:28px}
+.docs{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 0}
+.docs a{border:1px solid #4A5C86;padding:13px 18px;border-radius:4px;color:var(--paper);text-decoration:none;font-weight:600}
+.docs a:hover{border-color:var(--copper);color:var(--copper)}
+video{display:block;width:100%;aspect-ratio:16/9;background:#000}
+details{margin-top:8px} summary{cursor:pointer;color:var(--soft);padding:10px 0;width:max-content} details video{max-width:640px;margin-top:10px}
+img{display:block;max-width:100%;height:auto}
+
+/* Photos */
+.places{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin:44px 0 56px}
+.places img{width:100%;aspect-ratio:3/2;object-fit:cover;margin-bottom:18px}
+.places h3+p{margin-top:8px}
+.logo{width:76px;margin:0 0 20px}
+.photo{display:block;width:100%;max-width:420px;height:auto;margin:18px 0 0}
+
+footer{padding:44px max(5vw,20px)}
+footer .in{display:flex;flex-wrap:wrap;gap:10px 28px}
+
+@media(max-width:860px){
+  .hero .btns{grid-column:1/-1;margin-bottom:0}
+  #gen{grid-column:1/-1!important;justify-self:end;margin:28px 0 36px}
+  .split,.main,.jobs,.places{grid-template-columns:minmax(0,1fr)}
+  .road{grid-template-columns:minmax(0,1fr);border-top:0;border-left:2px solid var(--copper);gap:26px;margin-left:8px}
+  .road li{padding:0 0 0 26px} .road li::before{top:5px;left:-9px}
+  header b{display:none} nav{margin-left:-12px}
 }
-:root[data-theme="dark"]{
-  --paper:#101B2A; --panel:#16243A; --ink:#E4EAF1; --steel:#9AA8B9;
-  --rule:#2A3B53; --copper:#D69256; --copper-soft:#3A2E27; --todo:#4A3F1A;
-}
-
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:5rem}
-body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.65 var(--body);-webkit-font-smoothing:antialiased}
-img,svg{max-width:100%}
-a{color:var(--copper);text-underline-offset:.2em;text-decoration-thickness:1px}
-a:hover{text-decoration-thickness:2px}
-:focus-visible{outline:2px solid var(--copper);outline-offset:3px;border-radius:2px}
-h1,h2,h3{font-family:var(--display);line-height:1.1;margin:0}
-p{margin:0 0 1em}
-
-/* Placeholder text you still have to replace */
-.todo{background:var(--todo);padding:.05em .35em;border-radius:3px;font-style:italic}
-
-/* ---------- layout ---------- */
-.shell{display:grid;grid-template-columns:15rem 1fr;max-width:78rem;margin:0 auto}
-.side{min-width:0;position:sticky;top:0;height:100vh;padding:2.5rem 1.5rem;border-right:1px solid var(--rule);display:flex;flex-direction:column;gap:2rem}
-.side .mark{font-family:var(--display);font-weight:800;font-size:1.25rem;text-decoration:none;color:var(--ink)}
-.side nav ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.15rem}
-.side nav a{display:block;padding:.35rem .6rem;border-left:2px solid transparent;color:var(--steel);text-decoration:none;font-size:.95rem}
-.side nav a:hover{color:var(--ink)}
-.side nav a.active{color:var(--ink);border-left-color:var(--copper);font-weight:500}
-.side .foot{margin-top:auto;font-size:.875rem;color:var(--steel);display:flex;flex-direction:column;gap:.3rem}
-.side .foot a{color:var(--steel)}
-main{padding:0 clamp(1.25rem,5vw,4.5rem) 4rem;min-width:0}
-section{padding:4.5rem 0 1rem;border-top:1px solid var(--rule)}
-section:first-of-type{border-top:0}
-.col{max-width:44rem}
-h2{font-size:clamp(1.9rem,3.5vw,2.6rem);font-weight:800;letter-spacing:-.01em;margin-bottom:1.25rem}
-h3{font-size:1.35rem;font-weight:600;margin:2.25rem 0 .6rem}
-.lede{font-size:1.15rem;color:var(--steel)}
-
-/* ---------- hero ---------- */
-.hero{padding:5rem 0 3rem;border-top:0}
-.hero h1{font-size:clamp(3.2rem,9vw,6.5rem);font-weight:800;letter-spacing:-.03em;line-height:.92}
-.hero .who{font-size:clamp(1.15rem,2vw,1.35rem);max-width:36rem;margin:1.5rem 0 .75rem}
-.hero .seek{display:inline-block;background:var(--copper-soft);padding:.4rem .75rem;border-radius:4px;font-weight:500;margin-bottom:1.75rem}
-.actions{display:flex;flex-wrap:wrap;gap:.75rem}
-.btn{display:inline-block;padding:.7rem 1.15rem;border-radius:4px;font-weight:500;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink)}
-.btn.primary{background:var(--ink);color:var(--paper)}
-.btn:hover{text-decoration:none;border-color:var(--copper)}
-.btn.primary:hover{background:var(--copper);border-color:var(--copper)}
-.wave{display:block;width:100%;height:auto;margin-top:3rem;color:var(--copper)}
-.wave .pwm{fill:var(--rule)}
-.wave .sine{fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 2.2s .3s ease-out forwards}
-.wave .axis{stroke:var(--steel);stroke-width:1;opacity:.5}
-@keyframes draw{to{stroke-dashoffset:0}}
-@media (prefers-reduced-motion: reduce){.wave .sine{animation:none;stroke-dashoffset:0}html{scroll-behavior:auto}}
-
-/* ---------- status list ---------- */
-.status{display:grid;grid-template-columns:max-content 1fr;gap:.6rem 2rem;margin:1.5rem 0 0}
-.status dt{color:var(--steel)}
-.status dd{margin:0;font-weight:500}
-
-/* ---------- timeline (a real sequence, drawn as a wire) ---------- */
-.path{list-style:none;margin:2rem 0 0;padding:0;position:relative}
-.path::before{content:"";position:absolute;left:.45rem;top:.6rem;bottom:.6rem;width:2px;background:var(--copper)}
-.path li{position:relative;padding:0 0 1.6rem 2.25rem}
-.path li::before{content:"";position:absolute;left:0;top:.35rem;width:1rem;height:1rem;border-radius:50%;background:var(--copper);box-shadow:0 0 0 4px var(--paper)}
-.path li.next::before{background:var(--paper);border:2px dashed var(--copper)}
-.path .when{display:block;color:var(--steel);font-size:.9rem}
-.path strong{font-family:var(--display);font-size:1.15rem;font-weight:600}
-
-/* ---------- projects ---------- */
-.project{margin-top:2.5rem;padding:1.75rem;background:var(--panel);border:1px solid var(--rule);border-left:4px solid var(--copper);border-radius:2px 8px 8px 2px}
-.project h3{margin:0 0 .25rem}
-.project .meta{color:var(--steel);font-size:.95rem;margin-bottom:1.25rem}
-.star{display:grid;grid-template-columns:8.5rem 1fr;gap:.9rem 1.5rem;margin:0}
-.star dt{font-weight:600;color:var(--steel);font-size:.95rem;padding-top:.1rem}
-.star dd{margin:0}
-
-/* ---------- tables ---------- */
-.scroll{overflow-x:auto;margin:1rem 0}
-table{border-collapse:collapse;width:100%;min-width:32rem;font-size:.98rem}
-th,td{text-align:left;padding:.65rem .9rem .65rem 0;border-bottom:1px solid var(--rule);vertical-align:top}
-th{font-weight:600;color:var(--steel)}
-
-/* ---------- engagement & activities ---------- */
-.entries{display:grid;gap:0;margin-top:1rem}
-.entry{padding:1.25rem 0;border-bottom:1px solid var(--rule)}
-.entry h3{margin:0 0 .4rem;font-size:1.2rem}
-.entry p:last-child{margin-bottom:0}
-.tags{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:1rem 0}
-.tags li{border:1px solid var(--rule);padding:.3rem .8rem;border-radius:99px;background:var(--panel)}
-
-/* ---------- logbook ---------- */
-details{border-bottom:1px solid var(--rule)}
-summary{cursor:pointer;padding:1rem 0;font-weight:600;list-style:none;display:flex;gap:1rem;align-items:baseline}
-summary::-webkit-details-marker{display:none}
-summary::before{content:"+";font-family:var(--display);color:var(--copper);width:1rem;flex:none}
-details[open] summary::before{content:"−"}
-summary time{color:var(--steel);font-weight:400;font-size:.9rem;min-width:4.5rem}
-details .body{padding:0 0 1.25rem 2rem}
-
-footer{border-top:1px solid var(--rule);margin-top:4rem;padding-top:2rem;color:var(--steel);font-size:.95rem}
-
-/* ---------- mobile ---------- */
-@media (max-width: 860px){
-  .shell{grid-template-columns:1fr}
-  .side{position:sticky;top:0;z-index:10;height:auto;flex-direction:row;align-items:center;gap:1rem;padding:.75rem 1.25rem;border-right:0;border-bottom:1px solid var(--rule);background:var(--paper)}
-  .side nav{overflow-x:auto;flex:1}
-  .side nav ol{flex-direction:row}
-  .side nav a{border-left:0;border-bottom:2px solid transparent;white-space:nowrap}
-  .side nav a.active{border-bottom-color:var(--copper)}
-  .side .foot{display:none}
-  .star{grid-template-columns:1fr;gap:.15rem}
-  .star dd{margin-bottom:.8rem}
-  .status{grid-template-columns:1fr;gap:.1rem}
-  .status dd{margin-bottom:.6rem}
-}
+@media(max-width:560px){dl{grid-template-columns:minmax(0,1fr);gap:2px} dd{margin-bottom:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<div class="shell">
 
-  <aside class="side">
-    <a class="mark" href="#top">Saad Ouadi</a>
-    <nav aria-label="Sections">
-      <ol>
-        <li><a href="#top">Home</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#career">Career</a></li>
-        <li><a href="#international">International</a></li>
-        <li><a href="#engagement">Engagement</a></li>
-        <li><a href="#activities">Activities</a></li>
-        <li><a href="#logbook">Logbook</a></li>
-      </ol>
-    </nav>
-    <div class="foot">
-      <a href="mailto:saadouadi2005@gmail.com">saadouadi2005@gmail.com</a>
-      <a href="https://www.linkedin.com/in/saad-ouadi-bb5561372/">LinkedIn</a>
-      <a href="https://github.com/ouadi-saad">GitHub</a>
-    </div>
-  </aside>
+<header><div class="in">
+  <b>Saad OUADI</b>
+  <nav aria-label="Sections">
+    <a href="#home">Home</a>
+    <a href="#ppp">Professional project (PPP)</a>
+    <a href="#projects">Technical projects</a>
+    <a href="#studies">Studies</a>
+    <a href="#mobility">International mobility</a>
+    <a href="#engagement">Civic engagement</a>
+    <a href="#other">Other activities</a>
+  </nav>
+</div></header>
 
-  <main>
+<main>
 
-    <!-- =================== HOME =================== -->
-    <section class="hero" id="top">
-      <h1>Saad<br>Ouadi</h1>
-      <p class="who">Engineering student at ENSEEIHT in Toulouse, studying electronics, electrical energy and control engineering.</p>
-      <p class="seek">Looking for a 3-month internship in Toulouse from June 2027</p>
-      <div class="actions">
-        <a class="btn primary" href="assets/CV_Saad_Ouadi.pdf">Download my CV</a>
-        <a class="btn" href="mailto:saadouadi2005@gmail.com">Email me</a>
-      </div>
-
-      <!-- Decorative: a PWM signal and the sine wave it produces -->
-      <svg class="wave" viewBox="0 0 900 120" aria-hidden="true">
-        <line class="axis" x1="0" y1="60" x2="900" y2="60"/>
-        <g class="pwm" id="pwm"></g>
-        <path class="sine" d=""/>
-      </svg>
-
-      <div class="col" style="margin-top:3rem">
-        <p>This site is my Personal and Professional Project. Every experience on it is told the same way: the context, the problem, what I did, the outcome, and what I learned.</p>
-        <dl class="status">
-          <dt>Studies</dt><dd>2nd year, ENSEEIHT, 3EA department</dd>
-          <dt>Next step</dt><dd>2nd-year internship, June 2027</dd>
-          <dt>Semester 8 track</dt><dd><span class="todo">your track</span></dd>
-          <dt>Current focus</dt><dd><span class="todo">e.g. internship applications</span></dd>
-        </dl>
-      </div>
-
-      <h3>My path so far</h3>
-      <ol class="path">
-        <li><span class="when">Morocco</span><strong>Preparatory classes (CPGE)</strong><br>Two years of intensive maths and physics. <span class="todo">track: MP, PSI, PT…</span></li>
-        <li><span class="when">ENSEEIHT, Toulouse</span><strong>1st year, 3EA department</strong></li>
-        <li><span class="when">Summer 2026</span><strong>1st-year internship</strong><br><span class="todo">company, role</span></li>
-        <li><span class="when">2026 – 2027</span><strong>2nd year</strong><br>Coursework, N7 Racing, internship search.</li>
-        <li class="next"><span class="when">From June 2027</span><strong>2nd-year internship</strong><br>3 months in Toulouse.</li>
-      </ol>
-    </section>
-
-    <!-- =================== EDUCATION =================== -->
-    <section id="education">
-      <div class="col">
-        <h2>Education</h2>
-        <p class="lede">After two years of preparatory classes in Morocco, I joined ENSEEIHT, a Toulouse engineering school, in the department of electronics, electrical energy and control engineering (3EA).</p>
-        <p><span class="todo">Two or three sentences: what drew you to electrical engineering, and what surprised you once you started. Facts rather than adjectives.</span></p>
-
-        <h3>Choosing my semester 8 track</h3>
-        <p><span class="todo">Which tracks you compared, what decided it (courses, projects, where it leads in 3rd year).</span></p>
-        <p>Internship applications go out between October and January, before the semester starts. My track appears on my CV before I have followed it, so it has to be consistent with the rest of my profile.</p>
-
-        <h3>Skills and where they come from</h3>
-        <div class="scroll"><table>
-          <thead><tr><th>Area</th><th>Acquired through</th></tr></thead>
-          <tbody>
-            <tr><td>Power electronics and electrical machines</td><td>3EA courses, N7 Racing</td></tr>
-            <tr><td>Control engineering</td><td>3EA courses</td></tr>
-            <tr><td>Simulation tools</td><td><span class="todo">MATLAB/Simulink, PLECS…</span></td></tr>
-            <tr><td>Programming</td><td><span class="todo">Python, C…</span></td></tr>
-            <tr><td>Technical writing</td><td>Reports and CV written in LaTeX</td></tr>
-          </tbody>
-        </table></div>
-
-        <h3>What I still need to learn</h3>
-        <p><span class="todo">Be honest here: it is often the first thing a PPP jury reads. For example moving from simulation to real hardware, or managing a project.</span></p>
-      </div>
-    </section>
-
-    <!-- =================== PROJECTS =================== -->
-    <section id="projects">
-      <div class="col">
-        <h2>Projects</h2>
-        <p class="lede">What I built, and what each project taught me.</p>
-
-        <!-- Copy an <article> block to add a project -->
-        <article class="project">
-          <h3>N7 Racing</h3>
-          <p class="meta">ENSEEIHT Formula Student team. <span class="todo">period, role</span></p>
-          <dl class="star">
-            <dt>Context</dt><dd>N7 Racing designs an electric single-seater for the Formula Student competition. I work on the motor module.</dd>
-            <dt>Problem</dt><dd><span class="todo">What did the team need when you joined?</span></dd>
-            <dt>What I did</dt><dd><span class="todo">Two to four actions, one idea each.</span></dd>
-            <dt>Outcome</dt><dd><span class="todo">A concrete, checkable result.</span></dd>
-            <dt>What I learned</dt><dd><span class="todo">Technical lessons, and what working in a student team taught you.</span></dd>
-          </dl>
-        </article>
-
-        <article class="project">
-          <h3>Vibrational energy recovery tile</h3>
-          <p class="meta"><span class="todo">setting (TIPE? school project?), period, team size</span></p>
-          <dl class="star">
-            <dt>Context</dt><dd>Busy places such as stations and walkways see thousands of footsteps a day, all of it lost mechanical energy.</dd>
-            <dt>Problem</dt><dd>Can a floor tile convert that energy into electricity and store it to power public facilities?</dd>
-            <dt>What I did</dt><dd><span class="todo">Conversion principle, model, storage sizing, prototype or not.</span></dd>
-            <dt>Outcome</dt><dd><span class="todo">Energy recovered per step or per day, compared with the need.</span></dd>
-            <dt>What I learned</dt><dd><span class="todo">…</span></dd>
-          </dl>
-        </article>
-      </div>
-    </section>
-
-    <!-- =================== CAREER =================== -->
-    <section id="career">
-      <div class="col">
-        <h2>Career</h2>
-        <p class="lede">Where I am heading, and how I am getting there.</p>
-
-        <div class="scroll"><table>
-          <thead><tr><th>When</th><th>Goal</th></tr></thead>
-          <tbody>
-            <tr><td>2027</td><td>3-month 2nd-year internship in Toulouse. <span class="todo">field(s)</span></td></tr>
-            <tr><td>2028</td><td>3rd year and final-year internship. <span class="todo">…</span></td></tr>
-            <tr><td>Later</td><td><span class="todo">industries or roles that interest you</span></td></tr>
-          </tbody>
-        </table></div>
-
-        <h3>1st-year internship</h3>
-        <p><span class="todo">Company, dates, assignment, and what it taught you about the work you want, or don't want, to do.</span></p>
-
-        <h3>How I am searching for my internship</h3>
-        <ol class="path">
-          <li><span class="when">September – October 2026</span><strong>Prepare</strong><br>Rebuild my CV and this portfolio, list target companies.</li>
-          <li><span class="when">October 2026 – January 2027</span><strong>Apply</strong><br>Send applications early and widely, since some companies need several months of administrative clearance before hosting an intern.</li>
-          <li class="next"><span class="when">June 2027</span><strong>Start the internship</strong></li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- =================== INTERNATIONAL =================== -->
-    <section id="international">
-      <div class="col">
-        <h2>International and languages</h2>
-        <p class="lede">Living and studying in a second country changes how you work with people who think differently.</p>
-
-        <div class="scroll"><table>
-          <thead><tr><th>Country</th><th>What I did there</th><th>What it gave me</th></tr></thead>
-          <tbody>
-            <tr><td>Morocco</td><td>Schooling and preparatory classes</td><td><span class="todo">…</span></td></tr>
-            <tr><td>France</td><td>Engineering degree at ENSEEIHT</td><td><span class="todo">e.g. adapting on my own to a new academic and administrative system</span></td></tr>
-          </tbody>
-        </table></div>
-
-        <h3>Languages</h3>
-        <div class="scroll"><table>
-          <thead><tr><th>Language</th><th>Level</th><th>Evidence</th></tr></thead>
-          <tbody>
-            <tr><td>Arabic</td><td><span class="todo">level</span></td><td></td></tr>
-            <tr><td>French</td><td><span class="todo">level</span></td><td>Engineering studies taught in French</td></tr>
-            <tr><td>English</td><td><span class="todo">level</span></td><td><span class="todo">courses, certification…</span></td></tr>
-          </tbody>
-        </table></div>
-      </div>
-    </section>
-
-    <!-- =================== ENGAGEMENT =================== -->
-    <section id="engagement">
-      <div class="col">
-        <h2>Engagement</h2>
-        <p class="lede">The roles I take in a group, and what I took away from events outside the curriculum.</p>
-        <div class="entries">
-          <div class="entry">
-            <h3>Class representative, 1st year</h3>
-            <p>I relayed my group's requests to teaching staff and passed information back.</p>
-            <p><span class="todo">One specific situation: an issue you raised, how, and the result.</span></p>
-          </div>
-          <div class="entry">
-            <h3>VerifAid, CSR team project</h3>
-            <p>With my team, we designed an organisation that would certify existing fundraisers to guarantee their legitimacy. <a href="assets/VerifAid.pdf">See the slides (PDF)</a></p>
-            <p><span class="todo">Your role, and what you learned.</span></p>
-          </div>
-          <div class="entry">
-            <h3>Climate Fresk workshop</h3>
-            <p>A collaborative workshop on the causes and consequences of climate change.</p>
-            <p><span class="todo">How it changes the way you see your future job as an engineer.</span></p>
-          </div>
-          <div class="entry">
-            <h3>Near Future day: women in science</h3>
-            <p>Testimonies from female scientists who faced discrimination, up to physical and psychological violence.</p>
-            <p><span class="todo">What you will do differently in a team.</span></p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- =================== ACTIVITIES =================== -->
-    <section id="activities">
-      <div class="col">
-        <h2>Activities</h2>
-        <ul class="tags">
-          <li>Football</li>
-          <li>Swimming</li>
-          <li>Motorsport</li>
-        </ul>
-        <p><span class="todo">One or two sentences on what these bring you: team play, discipline, how motorsport led you to N7 Racing…</span></p>
-      </div>
-    </section>
-
-    <!-- =================== LOGBOOK =================== -->
-    <section id="logbook">
-      <div class="col">
-        <h2>Logbook</h2>
-        <p class="lede">A dated record of decisions, mistakes and fixes, kept throughout the year.</p>
-
-        <!-- Copy a <details> block to add an entry. Newest first. -->
-        <details>
-          <summary><time datetime="2026-09">Sep 2026</time>Moving my portfolio from Wix to my own website</summary>
-          <div class="body">
-            <p><strong>Context.</strong> Updating my PPP portfolio.</p>
-            <p><strong>What happened.</strong> My Wix site listed sections but showed little of how I work. I rebuilt it in HTML and hosted it on GitHub Pages.</p>
-            <p><strong>What I change.</strong> Every experience is now told as context, problem, action, outcome and lesson.</p>
-          </div>
-        </details>
-        <details>
-          <summary><time datetime="2026-09">Sep 2026</time>Choosing my semester 8 track</summary>
-          <div class="body">
-            <p><strong>What happened.</strong> <span class="todo">…</span></p>
-            <p><strong>What I change.</strong> My track shows on my CV before I even follow it, so it has to fit the rest of my profile.</p>
-          </div>
-        </details>
-        <details>
-          <summary><time datetime="2026-09">Sep 2026</time>Rebuilding my CV</summary>
-          <div class="body">
-            <p><strong>Context.</strong> Preparing internship applications.</p>
-            <p><strong>What happened.</strong> My sidebar-layout CV was read poorly by applicant tracking software, and my project work was barely visible.</p>
-            <p><strong>What I change.</strong> A single-column CV with its extracted text checked, and a profile written with facts instead of adjectives.</p>
-          </div>
-        </details>
-      </div>
-    </section>
-
-    <footer>
-      <p>Saad Ouadi, ENSEEIHT, Toulouse. <a href="mailto:saadouadi2005@gmail.com">saadouadi2005@gmail.com</a> · <a href="https://www.linkedin.com/in/saad-ouadi-bb5561372/">LinkedIn</a> · <a href="https://github.com/ouadi-saad">GitHub</a></p>
-    </footer>
-  </main>
+<!-- ============ HOME ============ -->
+<section class="band night hero" id="home"><div class="in">
+  <h1>Saad OUADI</h1>
+  <p class="who">Second-year engineering student at ENSEEIHT in Toulouse, in electrical energy. I like to calculate a system, simulate it, then test it.</p>
+  <p class="dim">Looking for a 3 to 4-month internship from June 2027, in Toulouse or the Paris region: power electronics, power grids or embedded systems.</p>
+  <div class="btns">
+    <a class="btn full" href="assets/PPP_Saad_Ouadi.pdf">PPP (in French)</a>
+    <a class="btn" href="assets/CV_Saad_Ouadi.pdf">CV (in French)</a>
+    <a class="btn" href="mailto:saadouadi2005@gmail.com">Email me</a>
+  </div>
+  <figure id="gen"><svg class="bg" width="2" height="2" aria-hidden="true"><path transform="rotate(62)" d="M0 -0L0 -0L0 -1L0 -2L1 -4L2 -6L3 -8L4 -11L6 -14L8 -17L11 -19L15 -22L18 -25L22 -28L27 -30L32 -32L37 -33L42 -34L48 -35L53 -34L58 -34L64 -32L69 -31L73 -28L77 -25L81 -22L84 -18L87 -14L89 -9L90 -5L90 -0L90 5L89 9L87 14L84 18L81 22L77 25L73 28L69 31L64 32L58 34L53 34L48 35L42 34L37 33L32 32L27 30L22 28L18 25L15 22L11 19L8 17L6 14L4 11L3 8L2 6L1 4L0 2L0 1L0 0L0 0M-0 -0L-0 -0L-0 -1L-0 -2L-1 -4L-2 -6L-3 -8L-4 -11L-6 -14L-8 -17L-11 -19L-15 -22L-18 -25L-22 -28L-27 -30L-32 -32L-37 -33L-42 -34L-48 -35L-53 -34L-58 -34L-64 -32L-69 -31L-73 -28L-77 -25L-81 -22L-84 -18L-87 -14L-89 -9L-90 -5L-90 -0L-90 5L-89 9L-87 14L-84 18L-81 22L-77 25L-73 28L-69 31L-64 32L-58 34L-53 34L-48 35L-42 34L-37 33L-32 32L-27 30L-22 28L-18 25L-15 22L-11 19L-8 17L-6 14L-4 11L-3 8L-2 6L-1 4L-0 2L-0 1L-0 0L-0 0M0 -0L0 -0L0 -1L1 -3L1 -6L2 -9L4 -12L6 -16L9 -20L13 -25L17 -29L22 -34L27 -38L34 -42L40 -45L48 -48L55 -50L63 -51L71 -52L80 -52L88 -51L95 -49L103 -46L110 -42L116 -38L122 -33L126 -27L130 -21L133 -14L134 -7L135 -0L134 7L133 14L130 21L126 27L122 33L116 38L110 42L103 46L95 49L88 51L80 52L71 52L63 51L55 50L48 48L40 45L34 42L27 38L22 34L17 29L13 25L9 20L6 16L4 12L2 9L1 6L1 3L0 1L0 0L0 0M-0 -0L-0 -0L-0 -1L-1 -3L-1 -6L-2 -9L-4 -12L-6 -16L-9 -20L-13 -25L-17 -29L-22 -34L-27 -38L-34 -42L-40 -45L-48 -48L-55 -50L-63 -51L-71 -52L-80 -52L-88 -51L-95 -49L-103 -46L-110 -42L-116 -38L-122 -33L-126 -27L-130 -21L-133 -14L-134 -7L-135 -0L-134 7L-133 14L-130 21L-126 27L-122 33L-116 38L-110 42L-103 46L-95 49L-88 51L-80 52L-71 52L-63 51L-55 50L-48 48L-40 45L-34 42L-27 38L-22 34L-17 29L-13 25L-9 20L-6 16L-4 12L-2 9L-1 6L-1 3L-0 1L-0 0L-0 0M0 -0L0 -1L0 -2L1 -5L2 -8L3 -13L6 -18L9 -23L13 -29L18 -36L24 -42L32 -49L40 -55L49 -60L58 -65L69 -69L80 -72L92 -74L103 -75L115 -75L127 -73L138 -70L149 -66L159 -61L168 -55L176 -47L182 -39L188 -30L192 -20L194 -10L195 -0L194 10L192 20L188 30L182 39L176 47L168 55L159 61L149 66L138 70L127 73L115 75L103 75L92 74L80 72L69 69L58 65L49 60L40 55L32 49L24 42L18 36L13 29L9 23L6 18L3 13L2 8L1 5L0 2L0 1L0 0M-0 -0L-0 -1L-0 -2L-1 -5L-2 -8L-3 -13L-6 -18L-9 -23L-13 -29L-18 -36L-24 -42L-32 -49L-40 -55L-49 -60L-58 -65L-69 -69L-80 -72L-92 -74L-103 -75L-115 -75L-127 -73L-138 -70L-149 -66L-159 -61L-168 -55L-176 -47L-182 -39L-188 -30L-192 -20L-194 -10L-195 -0L-194 10L-192 20L-188 30L-182 39L-176 47L-168 55L-159 61L-149 66L-138 70L-127 73L-115 75L-103 75L-92 74L-80 72L-69 69L-58 65L-49 60L-40 55L-32 49L-24 42L-18 36L-13 29L-9 23L-6 18L-3 13L-2 8L-1 5L-0 2L-0 1L-0 0M0 -0L0 -1L0 -3L1 -7L2 -12L5 -18L8 -25L13 -33L19 -42L26 -51L34 -60L44 -68L56 -77L69 -85L82 -92L97 -97L113 -102L129 -105L146 -106L162 -105L179 -103L195 -99L210 -93L224 -86L237 -77L248 -66L257 -55L265 -42L271 -28L274 -14L275 -0L274 14L271 28L265 42L257 55L248 66L237 77L224 86L210 93L195 99L179 103L162 105L146 106L129 105L113 102L97 97L82 92L69 85L56 77L44 68L34 60L26 51L19 42L13 33L8 25L5 18L2 12L1 7L0 3L0 1L0 0M-0 -0L-0 -1L-0 -3L-1 -7L-2 -12L-5 -18L-8 -25L-13 -33L-19 -42L-26 -51L-34 -60L-44 -68L-56 -77L-69 -85L-82 -92L-97 -97L-113 -102L-129 -105L-146 -106L-162 -105L-179 -103L-195 -99L-210 -93L-224 -86L-237 -77L-248 -66L-257 -55L-265 -42L-271 -28L-274 -14L-275 -0L-274 14L-271 28L-265 42L-257 55L-248 66L-237 77L-224 86L-210 93L-195 99L-179 103L-162 105L-146 106L-129 105L-113 102L-97 97L-82 92L-69 85L-56 77L-44 68L-34 60L-26 51L-19 42L-13 33L-8 25L-5 18L-2 12L-1 7L-0 3L-0 1L-0 0M0 -0L0 -1L0 -4L1 -9L3 -16L7 -25L11 -35L17 -46L26 -57L36 -70L47 -82L61 -95L77 -106L95 -117L114 -126L134 -134L156 -140L178 -144L201 -146L224 -146L247 -142L269 -137L290 -129L309 -119L327 -106L342 -92L356 -76L366 -58L374 -39L378 -20L380 -0L378 20L374 39L366 58L356 76L342 92L327 106L309 119L290 129L269 137L247 142L224 146L201 146L178 144L156 140L134 134L114 126L95 117L77 106L61 95L47 82L36 70L26 57L17 46L11 35L7 25L3 16L1 9L0 4L0 1L0 0M-0 -0L-0 -1L-0 -4L-1 -9L-3 -16L-7 -25L-11 -35L-17 -46L-26 -57L-36 -70L-47 -82L-61 -95L-77 -106L-95 -117L-114 -126L-134 -134L-156 -140L-178 -144L-201 -146L-224 -146L-247 -142L-269 -137L-290 -129L-309 -119L-327 -106L-342 -92L-356 -76L-366 -58L-374 -39L-378 -20L-380 -0L-378 20L-374 39L-366 58L-356 76L-342 92L-327 106L-309 119L-290 129L-269 137L-247 142L-224 146L-201 146L-178 144L-156 140L-134 134L-114 126L-95 117L-77 106L-61 95L-47 82L-36 70L-26 57L-17 46L-11 35L-7 25L-3 16L-1 9L-0 4L-0 1L-0 0M0 -0L0 -1L1 -6L2 -13L5 -22L9 -34L15 -47L24 -62L35 -79L49 -95L65 -113L84 -129L106 -145L130 -160L156 -173L184 -184L213 -192L244 -198L275 -200L307 -199L338 -195L368 -187L396 -177L423 -162L447 -145L469 -126L487 -103L501 -79L512 -54L518 -27L520 -0L518 27L512 54L501 79L487 103L469 126L447 145L423 162L396 177L368 187L338 195L307 199L275 200L244 198L213 192L184 184L156 173L130 160L106 145L84 129L65 113L49 95L35 79L24 62L15 47L9 34L5 22L2 13L1 6L0 1L0 0M-0 -0L-0 -1L-1 -6L-2 -13L-5 -22L-9 -34L-15 -47L-24 -62L-35 -79L-49 -95L-65 -113L-84 -129L-106 -145L-130 -160L-156 -173L-184 -184L-213 -192L-244 -198L-275 -200L-307 -199L-338 -195L-368 -187L-396 -177L-423 -162L-447 -145L-469 -126L-487 -103L-501 -79L-512 -54L-518 -27L-520 -0L-518 27L-512 54L-501 79L-487 103L-469 126L-447 145L-423 162L-396 177L-368 187L-338 195L-307 199L-275 200L-244 198L-213 192L-184 184L-156 173L-130 160L-106 145L-84 129L-65 113L-49 95L-35 79L-24 62L-15 47L-9 34L-5 22L-2 13L-1 6L-0 1L-0 0M0 -0L0 -2L1 -8L3 -17L6 -30L12 -46L21 -64L33 -85L48 -107L66 -130L89 -154L115 -177L144 -198L177 -219L213 -236L251 -251L291 -262L333 -270L376 -273L419 -272L461 -266L502 -256L541 -241L578 -222L611 -198L640 -171L664 -141L684 -108L698 -73L707 -37L710 -0L707 37L698 73L684 108L664 141L640 171L611 198L578 222L541 241L502 256L461 266L419 272L376 273L333 270L291 262L251 251L213 236L177 219L144 198L115 177L89 154L66 130L48 107L33 85L21 64L12 46L6 30L3 17L1 8L0 2L0 0M-0 -0L-0 -2L-1 -8L-3 -17L-6 -30L-12 -46L-21 -64L-33 -85L-48 -107L-66 -130L-89 -154L-115 -177L-144 -198L-177 -219L-213 -236L-251 -251L-291 -262L-333 -270L-376 -273L-419 -272L-461 -266L-502 -256L-541 -241L-578 -222L-611 -198L-640 -171L-664 -141L-684 -108L-698 -73L-707 -37L-710 -0L-707 37L-698 73L-684 108L-664 141L-640 171L-611 198L-578 222L-541 241L-502 256L-461 266L-419 272L-376 273L-333 270L-291 262L-251 251L-213 236L-177 219L-144 198L-115 177L-89 154L-66 130L-48 107L-33 85L-21 64L-12 46L-6 30L-3 17L-1 8L-0 2L-0 0M0 -0L0 -3L1 -10L4 -23L9 -41L17 -62L28 -87L44 -115L65 -145L90 -176L120 -208L155 -239L195 -268L239 -295L288 -319L339 -339L394 -355L451 -365L508 -369L566 -368L624 -360L679 -346L732 -326L781 -300L826 -268L865 -232L898 -191L925 -147L944 -99L956 -50L960 -0L956 50L944 99L925 147L898 191L865 232L826 268L781 300L732 326L679 346L624 360L566 368L508 369L451 365L394 355L339 339L288 319L239 295L195 268L155 239L120 208L90 176L65 145L44 115L28 87L17 62L9 41L4 23L1 10L0 3L0 0M-0 -0L-0 -3L-1 -10L-4 -23L-9 -41L-17 -62L-28 -87L-44 -115L-65 -145L-90 -176L-120 -208L-155 -239L-195 -268L-239 -295L-288 -319L-339 -339L-394 -355L-451 -365L-508 -369L-566 -368L-624 -360L-679 -346L-732 -326L-781 -300L-826 -268L-865 -232L-898 -191L-925 -147L-944 -99L-956 -50L-960 -0L-956 50L-944 99L-925 147L-898 191L-865 232L-826 268L-781 300L-732 326L-679 346L-624 360L-566 368L-508 369L-451 365L-394 355L-339 339L-288 319L-239 295L-195 268L-155 239L-120 208L-90 176L-65 145L-44 115L-28 87L-17 62L-9 41L-4 23L-1 10L-0 3L-0 0M0 -0L0 -4L1 -14L5 -31L12 -55L23 -84L38 -118L60 -156L87 -196L122 -239L162 -281L210 -323L264 -363L324 -400L389 -433L460 -460L534 -480L610 -494L688 -500L767 -498L844 -488L920 -469L991 -441L1058 -406L1118 -363L1172 -314L1217 -259L1253 -198L1279 -134L1295 -68L1300 -0L1295 68L1279 134L1253 198L1217 259L1172 314L1118 363L1058 406L991 441L920 469L844 487L767 498L688 500L610 494L534 480L460 460L389 433L324 400L264 363L210 323L162 281L122 239L87 196L60 156L38 118L23 84L12 55L5 31L1 14L0 4L0 0M-0 -0L-0 -4L-1 -14L-5 -31L-12 -55L-23 -84L-38 -118L-60 -156L-87 -196L-122 -239L-162 -281L-210 -323L-264 -363L-324 -400L-389 -433L-460 -460L-534 -480L-610 -494L-688 -500L-767 -498L-844 -488L-920 -469L-991 -441L-1058 -406L-1118 -363L-1172 -314L-1217 -259L-1253 -198L-1279 -134L-1295 -68L-1300 -0L-1295 68L-1279 134L-1253 198L-1217 259L-1172 314L-1118 363L-1058 406L-991 441L-920 469L-844 487L-767 498L-688 500L-610 494L-534 480L-460 460L-389 433L-324 400L-264 363L-210 323L-162 281L-122 239L-87 196L-60 156L-38 118L-23 84L-12 55L-5 31L-1 14L-0 4L-0 0"/></svg><canvas role="img" aria-label="A generator turns and charges a battery through an inverter"></canvas><i></i><figcaption>Spin the generator, then click the car</figcaption></figure>
 </div>
+  <button id="car" type="button" aria-label="Drive the car until the battery is empty"><svg width="78" height="26" viewBox="0 0 84 28" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6v8M2 4h13M72 24h11" stroke="#C3CBDB" stroke-width="2.6"/><path d="M7 18l4-6 13-1 5-6h5l3 6 9 1 27 7 7 3v1H12z" fill="#E3A06B"/><circle cx="41" cy="9" r="3.6" fill="#F5F5F2"/><g class="wheel"><circle cx="17" cy="20" r="7" fill="#0F1930" stroke="#C3CBDB" stroke-width="2"/><path d="M17 16v8M13 20h8" stroke="#C3CBDB" stroke-width="1.4"/></g><g class="wheel"><circle cx="64" cy="20.5" r="6.5" fill="#0F1930" stroke="#C3CBDB" stroke-width="2"/><path d="M64 17v7M60.5 20.5h7" stroke="#C3CBDB" stroke-width="1.4"/></g></svg></button>
+</section>
+
+<!-- ============ PPP ============ -->
+<section class="band night" id="ppp" style="background:#101B33"><div class="in">
+  <h2>Professional project (PPP)</h2>
+  <p class="lede">My goal is to become a power electronics design engineer, first in the automotive industry, then possibly in aeronautics.</p>
+
+  <div class="jobs">
+    <div><p class="when">First choice</p><h3>Design engineer, power electronics</h3><p class="dim" style="margin-top:12px">Calculate, simulate and develop the converters of a car or an aircraft: rectifiers, choppers and inverters. The job follows a product from the first calculation to the tests.</p></div>
+    <div><p class="when">Plan B</p><h3>Study engineer, power grids</h3><p class="dim" style="margin-top:12px">Simulate the grid to find out whether it can take a new solar or wind farm.</p></div>
+    <div><p class="when">Plan C</p><h3>Test engineer, electrical systems</h3><p class="dim" style="margin-top:12px">Test, measure, and find out why a system does not react as planned.</p></div>
+  </div>
+
+  <h3 class="sub">Road map</h3>
+  <ol class="road">
+    <li><p class="when">2027</p><h3>Semester 8, then internship</h3><p class="dim">SEF track (future electrical systems) under consideration. Internship from June.</p></li>
+    <li><p class="when">2027 – 2028</p><h3>Final year</h3><p class="dim">Energy conversion option (CERE), with the E2CMD master's degree if possible. Final internship with a German car maker.</p></li>
+    <li><p class="when">2028 – 2032</p><h3>First position</h3><p class="dim">Design engineer, or a PhD within a company.</p></li>
+    <li><p class="when">2032 – 2037</p><h3>Technical expert</h3><p class="dim">The person consulted on difficult design choices.</p></li>
+  </ol>
+
+  <h3 class="sub">What professionals told me</h3>
+  <div class="split" style="margin-top:22px;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:28px 40px">
+    <div><p class="when">Industry, Cirtem</p><p>This company near Toulouse designs power converters. Its strength is to master both the converter and what it feeds, such as the motor.</p></div>
+    <div><p class="when">Research, Schaeffler</p><p>A PhD student working inside the company described the daily life of research and development in industry.</p></div>
+    <div><p class="when">Business, Circet</p><p>An apprentice engineer in Bordeaux manages projects and clients. This is further from what I want to do.</p></div>
+  </div>
+  <p style="margin-top:14px"><b>What I take from it:</b> I want a technical job, in a company or in research.</p>
+
+  <!-- DOCUMENTS. A line marked "hidden" appears by itself once the file with that exact name is in the assets folder. -->
+  <h3 class="sub">Documents</h3>
+  <div class="docs">
+    <a href="assets/PPP_Saad_Ouadi.pdf">PPP slides, January 2027 (in French)</a>
+    <a href="assets/CV_Saad_Ouadi.pdf">CV in French</a>
+    <a href="assets/CV_Saad_Ouadi_EN.pdf">CV in English</a>
+    <a data-file hidden href="assets/Job_ad.pdf">Job advertisement</a>
+    <a data-file hidden href="assets/Cover_letter.pdf">Cover letter</a>
+    <a data-file hidden href="assets/Internship_report.pdf">First-year internship report</a>
+    <a data-file hidden href="assets/Interviews.pdf">Interview summaries</a>
+    <a href="https://www.linkedin.com/in/saad-ouadi-bb5561372/">LinkedIn profile</a>
+  </div>
+</div></section>
+
+<!-- ============ PROJECTS ============ -->
+<section class="band" id="projects"><div class="in">
+  <h2>Technical projects</h2>
+  <p class="lede">From a racing car to a floor that harvests footsteps.</p>
+
+  <div class="main">
+    <div>
+      <img class="logo" src="assets/n7-racing.png" alt="N7 Racing Team" width="400" height="400">
+      <p class="when">Since October 2025</p>
+      <h3>N7 Racing, Formula Student</h3>
+      <p style="margin-top:12px">The ENSEEIHT team designs an electric single-seater. I did my first-year internship there (six weeks, June and July 2026) and I have led the Energy sub-team since June 2026.</p>
+      <dl>
+        <dt>Question</dt><dd>Which inverter should the team buy to drive the car's motor?</dd>
+        <dt>Work</dt><dd>I simulated the motor and its control in PLECS, then added regenerative braking and a realistic battery model.</dd>
+        <dt>Result</dt><dd>The simulation confirmed the sizing, and the team selected the inverter for purchase.</dd>
+        <dt>Sharing</dt><dd>In October 2026 I designed and taught a technical course for about ten new members, with a PLECS lab.</dd>
+        <dt>Now</dt><dd>I am choosing the components of the car's power chain.</dd>
+      </dl>
+    </div>
+    <div>
+      <h3>The drive chain I worked on</h3>
+      <ul class="chain">
+        <li><b>Battery</b><span class="dim">Thévenin model, state of charge estimation</span></li>
+        <li><b>Inverter</b><span class="dim">DTI HV-850, chosen for its voltage, current and switching frequency</span></li>
+        <li><b>Motor</b><span class="dim">EMRAX 228, permanent magnet synchronous</span></li>
+        <li><b>Control</b><span class="dim">Field-oriented control, regenerative braking</span></li>
+      </ul>
+      <img class="photo" src="assets/n7-chassis.jpg" alt="Rear of the bare car chassis in the workshop, with the electric motor, the gearbox and the two rear wheels" width="777" height="361" loading="lazy">
+    </div>
+  </div>
+
+  <div class="rows">
+    <article class="split">
+      <div><p class="when">2024 – 2025</p><h3>Vibration energy harvesting</h3><img class="photo" src="assets/prototype.jpg" alt="Wooden prototype slab on four spring-loaded columns, each pressing on a round piezoelectric disc wired to the others" width="1620" height="1080" loading="lazy"></div>
+      <dl style="margin:0">
+        <dt>Question</dt><dd>Can a floor slab turn footsteps into electricity to power public facilities?</dd>
+        <dt>Work</dt><dd>I modelled and built a piezoelectric and electromagnetic harvester, then compared the model with measurements.</dd>
+        <dt>Result</dt><dd>The measurements led to a clear conclusion: the idea is not worthwhile for pavement slabs.</dd>
+      </dl>
+    </article>
+    <article class="split">
+      <div><p class="when">2025 – 2027</p><h3>NXP Cup, autonomous car</h3></div>
+      <dl style="margin:0">
+        <dt>Goal</dt><dd>Build a miniature car that follows a line on its own.</dd>
+        <dt>Work</dt><dd>Camera acquisition, line detection and motor drive on an NXP microcontroller.</dd>
+      </dl>
+    </article>
+    <article class="split">
+      <div><p class="when">2025 – 2026</p><h3>Autonomous vehicle on FPGA</h3></div>
+      <dl style="margin:0">
+        <dt>Setting</dt><dd>ENSEEIHT school project.</dd>
+        <dt>Work</dt><dd>Vehicle control programmed in C on a Nios II processor (Intel Cyclone V FPGA, Quartus).</dd>
+      </dl>
+    </article>
+  </div>
+</div></section>
+
+<!-- ============ STUDIES ============ -->
+<section class="band" id="studies" style="background:var(--panel)"><div class="in split">
+  <div><h2>Studies</h2><p class="lede">Maths and physics first, then electrical engineering.</p></div>
+  <div class="rows">
+    <div><p class="when">2025 – 2028</p><h3>ENSEEIHT, Toulouse INP</h3><p>Engineering degree in electronics, electrical energy and control engineering (3EA). I am in the energy branch: power conversion, control of electrical systems and machines, automatic control.</p></div>
+    <div><p class="when">2023 – 2025</p><h3>Preparatory classes, Rabat</h3><p>Two years of intensive maths and physics (MP) at CPGE Ibn Ghazi.</p></div>
+    <div><p class="when">2023</p><h3>Baccalaureate, Rabat</h3><p>Mathematical sciences, with highest honours, at Institut Ben M'Barek.</p></div>
+    <div><h3>Skills</h3>
+      <dl>
+        <dt>Simulation</dt><dd>PLECS, MATLAB/Simulink, PSpice</dd>
+        <dt>Programming</dt><dd>C, Python, SQL, Quartus</dd>
+        <dt>Design</dt><dd>FreeCAD, Photoshop, Premiere</dd>
+        <dt>Safety</dt><dd>French electrical safety authorisations BC, BR, B2, H0</dd>
+        <dt>Still to learn</dt><dd>Designing a power board, cooling it and limiting its interference</dd>
+      </dl></div>
+  </div>
+</div></section>
+
+<!-- ============ MOBILITY ============ -->
+<section class="band" id="mobility"><div class="in">
+  <h2>International mobility</h2>
+  <p class="lede">Travelling helps me understand how other people think.</p>
+  <div class="places">
+    <div><img src="assets/rabat.jpg" alt="Hassan Tower and the river in Rabat at dusk" width="1600" height="993" loading="lazy"><p class="when">Until 2025</p><h3>Morocco</h3><p>My home country, where I studied up to the end of preparatory classes.</p></div>
+    <div><img src="assets/toulouse.jpg" alt="The Garonne in Toulouse at night" width="1600" height="1053" loading="lazy"><p class="when">Since 2025</p><h3>France</h3><p>I had always wanted to continue my studies in France. I joined ENSEEIHT after the preparatory classes.</p></div>
+    <div><img src="assets/berlin.jpg" alt="Berlin and its television tower at dusk" width="847" height="565" loading="lazy"><p class="when">Goal for 2028</p><h3>Germany</h3><p>Germany leads in automotive engineering. I would like to do my final internship there, and I am taking German classes to prepare for it.</p></div>
+  </div>
+  <div class="split">
+    <h3 style="font-size:28px">Languages</h3>
+    <dl style="margin:0">
+      <dt>Arabic</dt><dd>Native</dd>
+      <dt>French</dt><dd>Native</dd>
+      <dt>English</dt><dd>C1</dd>
+      <dt>German</dt><dd>Beginner, classes in progress</dd>
+    </dl>
+  </div>
+</div></section>
+
+<!-- ============ ENGAGEMENT ============ -->
+<section class="band" id="engagement" style="background:var(--panel)"><div class="in split">
+  <div><h2>Civic engagement</h2><p class="lede">Social responsibility and life at school.</p></div>
+  <div class="rows">
+    <div><h3>VerifAid, team project</h3><p>In a team of six, we designed an independent organisation that checks online fundraisers in Morocco, so that people can give with confidence. It does not collect money: it certifies fundraisers that already exist.</p><p><a href="assets/VerifAid.pdf">See the VerifAid document (PDF)</a></p></div>
+    <div><p class="when">2025 – 2026</p><h3>Group delegate</h3><p>I passed information between the teachers and my group during the first year.</p></div>
+    <div><h3>Climate Fresk</h3><p>A team workshop on the causes of climate change and its effects on daily life.</p></div>
+    <div><h3>Near Future day</h3><p>Women scientists described the obstacles they faced in their careers, including physical and psychological violence.</p></div>
+  </div>
+</div></section>
+
+<!-- ============ OTHER ============ -->
+<section class="band" id="other"><div class="in split">
+  <div><h2>Other activities</h2></div>
+  <div class="rows">
+    <div><h3>Motorsport</h3><p>I am a car enthusiast, from road cars to Formula 1. It is one of the reasons I joined N7 Racing.</p></div>
+    <div><h3>Football and swimming</h3><p>Essential for a healthy life.</p></div>
+    <div><h3>Video games</h3><p>I enjoy playing, and I follow the industry behind the games.</p></div>
+  </div>
+</div></section>
+
+<!-- ============ VIDEO (closed by default) ============ -->
+<section class="band" id="video" style="padding-top:0;padding-bottom:36px"><div class="in">
+  <details><summary>Video presentation</summary>
+    <video controls preload="none" poster="assets/video.jpg" src="assets/video.mp4"></video>
+  </details>
+</div></section>
+
+</main>
+
+<footer class="night"><div class="in">
+  <a href="mailto:saadouadi2005@gmail.com">saadouadi2005@gmail.com</a>
+  <a href="https://www.linkedin.com/in/saad-ouadi-bb5561372/">LinkedIn</a>
+  <a href="https://github.com/ouadi-saad">GitHub</a>
+</div></footer>
 
 <script>
-// Draw the PWM bars and the sine wave
-(function(){
-  const W=900,H=120,mid=60,amp=44,periods=2,n=72;
-  const g=document.getElementById('pwm');
-  const step=W/n; let d='';
-  for(let i=0;i<n;i++){
-    const t=(i+.5)/n, v=Math.sin(2*Math.PI*periods*t);
-    const h=Math.abs(v)*amp, y=v>=0?mid-h:mid;
-    const r=document.createElementNS('http://www.w3.org/2000/svg','rect');
-    r.setAttribute('x',(i*step+1).toFixed(1)); r.setAttribute('y',y.toFixed(1));
-    r.setAttribute('width',(step*Math.abs(v)*0.8+1).toFixed(1)); r.setAttribute('height',Math.max(h,1).toFixed(1));
-    g.appendChild(r);
-  }
-  for(let x=0;x<=W;x+=4){
-    const y=mid-amp*Math.sin(2*Math.PI*periods*x/W);
-    d+=(x?'L':'M')+x+' '+y.toFixed(1);
-  }
-  document.querySelector('.wave .sine').setAttribute('d',d);
-})();
+{
+  // Home picture: circling the generator with the pointer spins it like a crank (moving elsewhere or scrolling helps a little).
+  // An inverter, used as a rectifier, turns its three-phase current into direct current that charges the battery.
+  // Clicking the car empties the battery: a full one is just enough for a lap of the screen.
+  const box=document.getElementById('gen'), cv=box.querySelector('canvas'), cap=box.querySelector('figcaption'), g=cv.getContext('2d');
+  const calm=matchMedia('(prefers-reduced-motion:reduce)').matches, TAU=Math.PI*2;
+  const W=300, H=104, X=50, Y=52, copper='#E3A06B', mist='#C3CBDB', night='#14213D', panel='#1E2E52', wire='#7F93C4';
+  let th=-.6, w=calm?0:9, charge=.2, flow=0, visible=true, last=0, frame=0, px=null, py=0, full=false;
+  const car=document.getElementById('car'), wheels=car.querySelectorAll('.wheel'), hero=car.parentElement;
+  let gone=0, v=0, driving=false, flat=false, clock=null, best=0;   // gone: part of the lap done, v: laps per second
+  const current=k=>full?0:Math.min(1,Math.abs(w)/9)*Math.sin(th-k*TAU/3);
+  const disc=(x,y,r,c)=>{ g.beginPath(); g.arc(x,y,r,0,TAU); g.fillStyle=c; g.fill(); };
+  const line=(c,n,...p)=>{ g.beginPath(); for(let i=0;i<p.length;i+=2) g.lineTo(p[i],p[i+1]); g.strokeStyle=c; g.lineWidth=n; g.stroke(); };
+  const round=(x,y,a,b,r)=>{ g.beginPath(); g.roundRect(x,y,a,b,r); };
+  const paint=()=>{
+    g.clearRect(0,0,W,H); g.lineCap=g.lineJoin='round';
+    // three phases to the inverter, two wires to the battery
+    for(let k=0;k<3;k++){ const y=Y-16+16*k, i=current(k); line(wire,1.5,X+40,y,140,y); g.globalAlpha=Math.abs(i); disc(116+i*13,y,2.6,copper); g.globalAlpha=1; }
+    for(const y of [Y-10,Y+10]){ line(wire,1.5,184,y,222,y); }
+    const p=full?0:Math.min(1,Math.abs(w)/5); g.globalAlpha=p;
+    for(let n=0;n<3;n++){ const f=(flow+n/3)%1; disc(186+f*34,Y-10,2.6,copper); disc(220-f*34,Y+10,2.6,copper); } g.globalAlpha=1;
+    // generator: six fixed coils around a magnet that turns
+    disc(X,Y,46,panel); disc(X,Y,29,night);
+    for(let k=0;k<6;k++){ const a=k*TAU/6, x=X+37*Math.cos(a), y=Y+37*Math.sin(a); disc(x,y,6,night); g.globalAlpha=.2+.8*Math.abs(current(k%3)); disc(x,y,6,copper); g.globalAlpha=1; }
+    for(const [q,c] of [[0,copper],[Math.PI,mist]]){ g.beginPath(); g.arc(X,Y,25,th+q-1.3,th+q+1.3); g.arc(X,Y,10,th+q+1.3,th+q-1.3,true); g.closePath(); g.fillStyle=c; g.fill(); }
+    disc(X,Y,5,'#F5F5F2');
+    // inverter: alternating on one side, direct on the other
+    round(140,Y-22,44,44,5); g.fillStyle=panel; g.fill(); g.strokeStyle=mist; g.lineWidth=1.5; g.stroke(); line(mist,1.5,144,Y+18,180,Y-18);
+    g.beginPath(); for(let x=0;x<=14;x++) g.lineTo(146+x,Y-10-4*Math.sin(x/14*TAU)); g.strokeStyle=copper; g.lineWidth=2; g.stroke();
+    line(copper,2,164,Y+9,178,Y+9); line(copper,2,164,Y+14,178,Y+14);
+    // battery and its level
+    round(222,Y-20,66,40,6); g.fillStyle=night; g.fill(); g.strokeStyle=mist; g.lineWidth=2; g.stroke();
+    round(290,Y-8,5,16,2); g.fillStyle=mist; g.fill();
+    if(charge>.005){ round(226,Y-16,Math.max(4,58*charge),32,3); g.fillStyle=copper; g.fill(); }
+    const label=Math.floor(charge*100+.001)+'%'; g.font='700 15px "Public Sans",sans-serif'; g.textAlign='center'; g.textBaseline='middle';
+    const text=c=>{ g.fillStyle=c; g.fillText(label,255,Y+1); };
+    text('#F5F5F2'); g.save(); g.beginPath(); g.rect(226,Y-16,58*charge,32); g.clip(); text(night); g.restore();
+  };
+  const fill=c=>{ if(c<=0||full) return; charge=Math.min(1,charge+c); if(charge===1){ full=true; cap.textContent='Battery full: click the car'; }
+    else if(!driving&&charge>.2&&/Out/.test(cap.textContent)) cap.textContent='Keep spinning, or click the car'; };
+  const place=()=>{   // the car leaves on the right, comes back on the left and parks under the battery
+    const wide=hero.clientWidth, size=car.offsetWidth, lap=wide+size, home=box.getBoundingClientRect().right-hero.getBoundingClientRect().left-size;
+    let x=home+gone*lap; if(x>wide) x-=lap;
+    car.style.transform=`translateX(${x}px)`; wheels.forEach(o=>o.style.transform=`rotate(${gone*lap/7}rad)`);
+  };
+  const drive=dt=>{
+    const left=1-gone, goal=!flat?Math.min(.27+Math.abs(w)*.018,.02+left*1.6):0, was=v;   // spinning the generator during the lap makes the car faster
+    v+=(goal-v)*Math.min(1,dt*(goal?2.2:3)); if(!flat&&v<was) fill((was-v)*.2);   // regenerative braking
+    if(clock!==null) clock+=dt; const d=Math.min(left,v*dt); gone+=d; charge=Math.max(0,charge-d*.97); if(d) full=false; if(!charge){ flat=true; clock=null; }
+    if(gone>=1){ gone=v=0; driving=false; 
+      const lap=clock; if(lap&&(!best||lap<best)) best=lap;
+      cap.textContent=lap?`Lap: ${lap.toFixed(2)} s, best: ${best.toFixed(2)} s`:'One lap done! Now try it in one go'; }
+    else if(flat&&v<.004){ v=0; driving=false; cap.textContent='Out of battery: spin the generator'; }
+    place();
+  };
+  const step=t=>{
+    frame=0; const dt=Math.min(.033,(t-last)/1000||.016); last=t;
+    w*=Math.exp(-dt*(full?.35:.8)); if(Math.abs(w)<.15) w=0;   // charging brakes the generator
+    th+=w*dt; flow=(flow+Math.abs(w)*dt*.12)%1; fill(w*w*dt*.0016); if(driving) drive(dt);
+    paint(); if(visible&&(w||driving)) go();
+  };
+  const go=()=>{ if(!frame) frame=requestAnimationFrame(step); };
+  const spin=(d,top)=>{   // d: push, with its direction; top: highest speed this gesture can give
+    if(calm){ fill(Math.abs(d)*.01); return paint(); }   // no motion for people who asked for none
+    if(Math.abs(w+d)<=Math.max(top,Math.abs(w))) w+=d; if(visible) go();
+  };
+  const push=d=>spin(Math.min(80,d)*.005*(w<0?-1:1),8);
+  addEventListener('pointermove',e=>{
+    if(px!==null){
+      const b=cv.getBoundingClientRect(), ax=px-b.left-X, ay=py-b.top-Y, bx=e.clientX-b.left-X, by=e.clientY-b.top-Y;
+      if(Math.hypot(bx,by)<120&&Math.hypot(bx,by)>6) spin(Math.atan2(ax*by-ay*bx,ax*bx+ay*by)*1.7,16);
+      else push(Math.hypot(bx-ax,by-ay));
+    }
+    px=e.clientX; py=e.clientY;
+  },{passive:true});
+  addEventListener('pointerdown',e=>{ px=e.clientX; py=e.clientY; },{passive:true});
+  car.addEventListener('click',()=>{
+    if(!charge){ cap.textContent='Out of battery: spin the generator'; return; }
+    if(driving) return;
+    driving=true; flat=false; clock=gone||calm?null:0; cap.textContent='Keep spinning to go faster';
+    if(calm){ while(driving) drive(.03); return paint(); }
+    go();
+  });
+  let sy=scrollY; addEventListener('scroll',()=>{ push(Math.min(80,Math.abs(scrollY-sy))); sy=scrollY; },{passive:true});
+  const fit=()=>{ const d=Math.min(devicePixelRatio||1,3); cv.width=W*d; cv.height=H*d; g.setTransform(d,0,0,d,0,0); paint(); place(); };
+  fit(); addEventListener('resize',fit); document.fonts?.ready.then(paint);
+  new IntersectionObserver(e=>{ visible=e[0].isIntersecting; if(visible) go(); }).observe(cv);
 
-// Highlight the current section in the menu
-(function(){
-  const links=[...document.querySelectorAll('.side nav a')];
-  const map=new Map(links.map(a=>[a.getAttribute('href').slice(1),a]));
-  const obs=new IntersectionObserver(es=>{
-    es.forEach(e=>{ if(e.isIntersecting){ links.forEach(l=>l.classList.remove('active')); const a=map.get(e.target.id); if(a){ a.classList.add('active'); const nav=a.closest('nav'); if(nav.scrollWidth>nav.clientWidth){ nav.scrollLeft=a.offsetLeft-16; } } }});
-  },{rootMargin:'-40% 0px -55% 0px'});
-  document.querySelectorAll('main section[id]').forEach(s=>obs.observe(s));
-})();
+  // Show a document only when its file is really online
+  document.querySelectorAll('[data-file]').forEach(el=>{
+    fetch(el.getAttribute('href'),{method:'HEAD'}).then(r=>{ if(r.ok) el.hidden=false; }).catch(()=>{});
+  });
+
+  // Underline the current section in the menu
+  const links=[...document.querySelectorAll('nav a')];
+  const seen=new IntersectionObserver(es=>es.forEach(e=>{
+    if(!e.isIntersecting) return;
+    links.forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id));
+    const a=links.find(a=>a.classList.contains('on')), n=a.parentElement;
+    if(n.scrollWidth>n.clientWidth) n.scrollLeft=a.offsetLeft-n.offsetLeft-20;
+  }),{rootMargin:'-40% 0px -55% 0px'});
+  document.querySelectorAll('main section:not(#video)').forEach(s=>seen.observe(s));
+}
 </script>
 </body>
 </html>
